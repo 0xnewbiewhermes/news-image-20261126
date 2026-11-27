@@ -351,7 +351,7 @@ def build_html() -> str:
                 "(Feb 2027), alongside Boone &amp; Brunnermeier for ECB board seats; fiscal hawks deadlock "
                 "long-term budget to Dec. <i>(EU Council)</i>"
             ),
-            "why": "Reshapes euro leadership &amp; exposes EU budget rift.",
+            "why": "Reshapes euro policy &amp; exposes EU budget rift.",
         },
         {
             "num": 2,
