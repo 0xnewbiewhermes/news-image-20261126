@@ -17,77 +17,11 @@
   .page {
     width: 1024px;
     height: 1024px;
-    padding: 8px 14px 7px 14px;
+    padding: 8px 13px 6px 13px;
     display: flex;
     flex-direction: column;
-    gap: 7px;
+    gap: 6.5px;
     background: #EFE9DB;
-  }
-
-  /* TOP MASTHEAD — UNMISTAKABLE AT 300px */
-  .masthead {
-    border-top: 4px solid #0F172A;
-    border-bottom: 2.2px solid #0F172A;
-    padding: 5px 0 5px 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    height: 68px;
-  }
-  .mast-left {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-  }
-  .mast-date {
-    display: inline-block;
-    background: #991B1B;
-    color: #FFFFFF;
-    font-size: 16px;
-    font-weight: 900;
-    padding: 3px 10px;
-    border-radius: 3px;
-    letter-spacing: 0.4px;
-  }
-  .mast-utc {
-    font-size: 9.8px;
-    font-weight: 800;
-    color: #334155;
-    letter-spacing: 0.3px;
-  }
-  .mast-title {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 38px;
-    font-weight: 900;
-    color: #0F172A;
-    letter-spacing: -0.8px;
-    line-height: 0.92;
-  }
-  .mast-kpis {
-    display: flex;
-    gap: 6px;
-  }
-  .kpi {
-    background: #E4DCC9;
-    border: 1.4px solid #64748B;
-    border-radius: 3px;
-    padding: 3px 8px;
-    text-align: center;
-    line-height: 1.05;
-  }
-  .kpi-n {
-    display: block;
-    font-size: 15px;
-    font-weight: 900;
-    color: #0F172A;
-  }
-  .kpi-l {
-    display: block;
-    font-size: 7.8px;
-    font-weight: 900;
-    color: #334155;
-    letter-spacing: 0.3px;
   }
 
   .mast-wrap {
@@ -95,16 +29,80 @@
     flex-direction: column;
     gap: 4px;
   }
+  .masthead {
+    border-top: 4.5px solid #0F172A;
+    border-bottom: 2.2px solid #0F172A;
+    padding: 4px 0 4px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    height: 66px;
+  }
+  .mast-left {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5px;
+  }
+  .mast-date {
+    display: inline-block;
+    background: #991B1B;
+    color: #FFFFFF;
+    font-size: 16.5px;
+    font-weight: 900;
+    padding: 3px 10px;
+    border-radius: 3px;
+    letter-spacing: 0.4px;
+  }
+  .mast-utc {
+    font-size: 10.2px;
+    font-weight: 800;
+    color: #334155;
+    letter-spacing: 0.25px;
+  }
+  .mast-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 39px;
+    font-weight: 900;
+    color: #0F172A;
+    letter-spacing: -0.8px;
+    line-height: 0.92;
+  }
+  .mast-kpis {
+    display: flex;
+    gap: 5px;
+  }
+  .kpi {
+    background: #E4DCC9;
+    border: 1.5px solid #475569;
+    border-radius: 3px;
+    padding: 2.5px 8px;
+    text-align: center;
+    line-height: 1.05;
+  }
+  .kpi-n {
+    display: block;
+    font-size: 16px;
+    font-weight: 900;
+    color: #0F172A;
+  }
+  .kpi-l {
+    display: block;
+    font-size: 8.2px;
+    font-weight: 900;
+    color: #334155;
+    letter-spacing: 0.25px;
+  }
   .utc-bar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     background: #E4DCC9;
-    border: 1px solid #B6AC99;
-    border-radius: 2px;
-    padding: 2.5px 9px;
-    font-size: 9.4px;
-    font-weight: 700;
+    border: 1.2px solid #94A3B8;
+    border-radius: 2.5px;
+    padding: 2.5px 10px;
+    font-size: 10.5px;
+    font-weight: 800;
     color: #0F172A;
   }
   .utc-bar b {
@@ -112,7 +110,7 @@
     font-weight: 900;
   }
 
-  /* 3x3 VISUAL STORY GRID (9 GIANT ILLUSTRATED PANELS) */
+  /* 3x3 PICTORIAL GRID — ZERO FINE PRINT ANYWHERE */
   .grid9 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -122,31 +120,31 @@
   }
   .card {
     background: #FBF8F0;
-    border: 1.3px solid #B6AC99;
+    border: 1.3px solid #94A3B8;
     border-radius: 4px;
-    padding: 5.5px 8px 6px 8px;
+    padding: 5.5px 8px 5.5px 8px;
     display: flex;
     flex-direction: column;
-    gap: 5.5px;
+    gap: 4.5px;
     overflow: hidden;
   }
   .eyebrow {
     display: flex;
     align-items: center;
     gap: 5px;
-    font-size: 9.6px;
+    font-size: 10.4px;
     font-weight: 900;
-    letter-spacing: 0.3px;
+    letter-spacing: 0.25px;
   }
   .pin {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 18px;
-    height: 18px;
+    width: 19px;
+    height: 19px;
     border-radius: 50%;
     color: #FFFFFF;
-    font-size: 11px;
+    font-size: 11.5px;
     font-weight: 900;
     flex-shrink: 0;
   }
@@ -157,37 +155,39 @@
   }
   .hl {
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 17px;
+    font-size: 18.2px;
     font-weight: 900;
-    line-height: 1.13;
+    line-height: 1.11;
     color: #0F172A;
-    letter-spacing: -0.2px;
+    letter-spacing: -0.3px;
   }
   .body {
-    font-size: 11.4px;
-    line-height: 1.26;
+    font-size: 12.2px;
+    line-height: 1.22;
     color: #1E293B;
+    font-weight: 500;
   }
-  .body i {
-    color: #475569;
-    font-size: 10.3px;
+  .body b {
+    color: #334155;
+    font-weight: 800;
+    font-size: 11px;
   }
 
-  /* BOTTOM ATLAS STRIP: MAP + 4 LARGE BRIEFS + DATE CHECK */
+  /* BOTTOM ATLAS STRIP — ALL TEXT >=11.2px */
   .bottom {
     display: grid;
-    grid-template-columns: 300px 1fr 276px;
-    gap: 9px;
-    height: 144px;
+    grid-template-columns: 288px 1fr 274px;
+    gap: 8px;
+    height: 146px;
     overflow: hidden;
   }
   .panel-hdr {
-    font-size: 9.6px;
+    font-size: 10.2px;
     font-weight: 900;
     color: #0F172A;
-    letter-spacing: 0.35px;
+    letter-spacing: 0.3px;
     text-transform: uppercase;
-    border-bottom: 1.8px solid #0F172A;
+    border-bottom: 2px solid #0F172A;
     padding-bottom: 2px;
     margin-bottom: 4px;
     display: flex;
@@ -200,7 +200,7 @@
   }
   .briefs-box {
     background: #FBF8F0;
-    border: 1.3px solid #B6AC99;
+    border: 1.3px solid #94A3B8;
     border-radius: 4px;
     padding: 5px 8px;
     display: flex;
@@ -211,19 +211,20 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 4px;
+    gap: 3px;
     flex: 1;
   }
   .brief {
     display: flex;
     align-items: flex-start;
     gap: 5px;
-    font-size: 10.8px;
-    line-height: 1.2;
+    font-size: 11.4px;
+    line-height: 1.18;
     color: #0F172A;
+    font-weight: 500;
   }
   .b-bar {
-    width: 3px;
+    width: 3.2px;
     height: 14px;
     border-radius: 1px;
     flex-shrink: 0;
@@ -234,8 +235,8 @@
   }
   .audit-box {
     background: #F6ECE8;
-    border: 1.3px solid #B91C1C;
-    border-left: 4px solid #B91C1C;
+    border: 1.4px solid #B91C1C;
+    border-left: 4.5px solid #B91C1C;
     border-radius: 4px;
     padding: 5px 8px;
     display: flex;
@@ -243,39 +244,38 @@
     justify-content: space-between;
   }
   .audit-hdr {
-    font-size: 9.6px;
+    font-size: 10.4px;
     font-weight: 900;
     color: #991B1B;
-    border-bottom: 1.5px solid #B91C1C;
+    border-bottom: 1.8px solid #B91C1C;
     padding-bottom: 2px;
     margin-bottom: 3px;
   }
   .audit-row {
-    font-size: 10.2px;
-    line-height: 1.2;
+    font-size: 11.2px;
+    line-height: 1.18;
     color: #0F172A;
-    font-weight: 600;
+    font-weight: 700;
   }
   .atag {
     display: inline-block;
     background: #7F1D1D;
     color: #FFFFFF;
-    font-size: 8.2px;
+    font-size: 8.8px;
     font-weight: 900;
-    padding: 1px 4px;
+    padding: 1px 4.5px;
     border-radius: 2px;
     margin-right: 4px;
   }
 
-  /* FOOTER */
   .footer {
-    border-top: 1.8px solid #0F172A;
-    padding-top: 2.5px;
+    border-top: 2px solid #0F172A;
+    padding-top: 2px;
     display: flex;
     justify-content: space-between;
-    font-size: 9px;
+    font-size: 9.6px;
     font-weight: 800;
-    color: #1E293B;
+    color: #0F172A;
     height: 16px;
   }
 </style>
@@ -293,16 +293,16 @@
       <div class="mast-kpis">
         <div class="kpi"><span class="kpi-n">13</span><span class="kpi-l">STORIES</span></div>
         <div class="kpi"><span class="kpi-n">7</span><span class="kpi-l">CONTINENTS</span></div>
-        <div class="kpi"><span class="kpi-n">9</span><span class="kpi-l">VISUALS</span></div>
+        <div class="kpi"><span class="kpi-n">9</span><span class="kpi-l">SCENES</span></div>
       </div>
     </header>
     <div class="utc-bar">
-      <span><b>UTC TIMELINE:</b></span>
-      <span><b>03:30</b> Gaza dawn strike</span>
-      <span><b>07:00</b> Rupiah 18.4K &amp; Hanoi talks</span>
-      <span><b>11:30</b> Kuwait &amp; Jazan hits</span>
-      <span><b>15:00</b> Brussels ECB &amp; MFF</span>
-      <span><b>17:30</b> US storm &amp; parade delay</span>
+      <span><b>UTC:</b></span>
+      <span><b>03:30</b> Gaza strike</span>
+      <span><b>07:00</b> Rupiah 18.4K</span>
+      <span><b>11:30</b> Kuwait &amp; Jazan</span>
+      <span><b>15:00</b> EU ECB &amp; MFF</span>
+      <span><b>17:30</b> US 70 mph storm</span>
     </div>
   </div>
 
@@ -312,375 +312,421 @@
           <div class="eyebrow">
             <span class="pin" style="background:#1D4ED8;">1</span>
             <span class="reg" style="color:#1D4ED8;">EUROPE · ECONOMY</span>
-            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
+            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
           </div>
           
-    <svg viewBox="0 0 310 108" width="310" height="108" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;border-radius:3px;">
+    <svg viewBox="0 0 310 118" width="310" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:118px;border-radius:3px;">
       <defs>
-        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#0B1F4D"/>
+        <linearGradient id="sky1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#0A1940"/>
+          <stop offset="55%" stop-color="#1E3A8A"/>
           <stop offset="100%" stop-color="#1D4ED8"/>
         </linearGradient>
+        <radialGradient id="glow1" cx="27%" cy="46%" r="36%">
+          <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.45"/>
+          <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0"/>
+        </radialGradient>
       </defs>
-      <rect width="310" height="108" fill="url(#g1)"/>
-      <circle cx="66" cy="54" r="39" fill="#172554" stroke="#93C5FD" stroke-width="1.8"/>
-      <circle cx="66.0" cy="25.0" r="2.7" fill="#FACC15"/><circle cx="80.5" cy="28.9" r="2.7" fill="#FACC15"/><circle cx="91.1" cy="39.5" r="2.7" fill="#FACC15"/><circle cx="95.0" cy="54.0" r="2.7" fill="#FACC15"/><circle cx="91.1" cy="68.5" r="2.7" fill="#FACC15"/><circle cx="80.5" cy="79.1" r="2.7" fill="#FACC15"/><circle cx="66.0" cy="83.0" r="2.7" fill="#FACC15"/><circle cx="51.5" cy="79.1" r="2.7" fill="#FACC15"/><circle cx="40.9" cy="68.5" r="2.7" fill="#FACC15"/><circle cx="37.0" cy="54.0" r="2.7" fill="#FACC15"/><circle cx="40.9" cy="39.5" r="2.7" fill="#FACC15"/><circle cx="51.5" cy="28.9" r="2.7" fill="#FACC15"/>
-      <text x="66" y="67" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="900" fill="#FFFFFF">€</text>
-
-      <rect x="122" y="10" width="178" height="30" rx="3" fill="#FACC15"/>
-      <text x="211" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="14.5" font-weight="900" fill="#0F172A">ECB: SPAIN'S DE COS</text>
-
-      <rect x="122" y="47" width="178" height="18" rx="3" fill="#0F172A"/>
-      <rect x="122" y="47" width="96" height="18" rx="3" fill="#38BDF8"/>
-      <rect x="222" y="47" width="78" height="18" rx="3" fill="#F59E0B"/>
-      <text x="170" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="900" fill="#0F172A">DEFENSE</text>
-      <text x="261" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="900" fill="#0F172A">FARM</text>
-
-      <rect x="122" y="72" width="178" height="27" rx="3" fill="#B91C1C" stroke="#FECACA" stroke-width="1.3"/>
-      <text x="211" y="90.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.5" font-weight="900" fill="#FFFFFF">€1.58T MFF STALLS</text>
+      <rect width="310" height="118" fill="url(#sky1)"/>
+      <rect width="310" height="118" fill="url(#glow1)"/>
+      <!-- ECB Frankfurt Twin Glass Towers & Brussels Dome Silhouette -->
+      <path d="M162,118 L170,22 L192,18 L196,118 Z" fill="#0F172A" stroke="#60A5FA" stroke-width="1.2"/>
+      <path d="M198,118 L202,28 L224,24 L232,118 Z" fill="#172554" stroke="#93C5FD" stroke-width="1.2"/>
+      <!-- Classical Brussels Council Columns -->
+      <g fill="#1E293B" stroke="#93C5FD" stroke-opacity="0.5" stroke-width="0.9">
+        <rect x="238" y="64" width="64" height="54"/>
+        <rect x="244" y="72" width="7" height="38" fill="#334155"/>
+        <rect x="256" y="72" width="7" height="38" fill="#334155"/>
+        <rect x="268" y="72" width="7" height="38" fill="#334155"/>
+        <rect x="280" y="72" width="7" height="38" fill="#334155"/>
+        <polygon points="234,64 270,46 306,64" fill="#0F172A" stroke="#FACC15" stroke-width="1.3"/>
+      </g>
+      <!-- Glowing Euro Emblem & 12 Stars -->
+      <circle cx="82" cy="54" r="44" fill="#0F2557" fill-opacity="0.82" stroke="#93C5FD" stroke-width="1.6"/>
+      <circle cx="82.0" cy="20.0" r="3.0" fill="#FACC15"/><circle cx="99.0" cy="24.6" r="3.0" fill="#FACC15"/><circle cx="111.4" cy="37.0" r="3.0" fill="#FACC15"/><circle cx="116.0" cy="54.0" r="3.0" fill="#FACC15"/><circle cx="111.4" cy="71.0" r="3.0" fill="#FACC15"/><circle cx="99.0" cy="83.4" r="3.0" fill="#FACC15"/><circle cx="82.0" cy="88.0" r="3.0" fill="#FACC15"/><circle cx="65.0" cy="83.4" r="3.0" fill="#FACC15"/><circle cx="52.6" cy="71.0" r="3.0" fill="#FACC15"/><circle cx="48.0" cy="54.0" r="3.0" fill="#FACC15"/><circle cx="52.6" cy="37.0" r="3.0" fill="#FACC15"/><circle cx="65.0" cy="24.6" r="3.0" fill="#FACC15"/>
+      <text x="82" y="70" text-anchor="middle" font-family="Georgia,serif" font-size="46" font-weight="900" fill="#FFFFFF">€</text>
+      <!-- Single Bold Stamp -->
+      <rect x="148" y="84" width="154" height="27" rx="3" fill="#FACC15" stroke="#0F172A" stroke-width="1.2"/>
+      <text x="225" y="102.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14.5" font-weight="900" fill="#0F172A">DE COS · €1.58T</text>
     </svg>
     
-          <h2 class="hl">EU Picks Spain's Hernández de Cos for ECB; €1.58T Budget Stalls</h2>
-          <p class="body">Brussels summit backs BIS chief to succeed Lagarde (Feb 2027); fiscal hawks deadlock 2028–34 budget to Dec. <i>(EU Council)</i></p>
+          <h2 class="hl">EU Picks Spain's de Cos for ECB; €1.58T Budget Stalls</h2>
+          <p class="body">Brussels picks BIS chief to succeed Lagarde; budget talks deadlock. <b>(EU Council)</b></p>
         </article>
         
         <article class="card" style="border-top:4px solid #B91C1C;">
           <div class="eyebrow">
             <span class="pin" style="background:#B91C1C;">2</span>
             <span class="reg" style="color:#B91C1C;">MIDDLE EAST · SECURITY</span>
-            <span class="badges"><span style="display:inline-block;background:#14532D;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CONFIRMED</span> <span style="display:inline-block;background:#991B1B;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CLAIM</span></span>
+            <span class="badges"><span style="display:inline-block;background:#14532D;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CONFIRMED</span> <span style="display:inline-block;background:#991B1B;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CLAIM</span></span>
           </div>
           
-    <svg viewBox="0 0 310 108" width="310" height="108" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;border-radius:3px;">
+    <svg viewBox="0 0 310 118" width="310" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:118px;border-radius:3px;">
       <defs>
-        <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#290D11"/>
-          <stop offset="100%" stop-color="#4A171B"/>
+        <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1F0A0E"/>
+          <stop offset="60%" stop-color="#451217"/>
+          <stop offset="100%" stop-color="#271216"/>
         </linearGradient>
       </defs>
-      <rect width="310" height="108" fill="url(#g2)"/>
-      <!-- Arabian Peninsula & Seas -->
-      <path d="M10,16 L104,10 L144,34 L182,30 L204,54 L164,98 L92,100 L34,74 Z" fill="#7C3F2C" fill-opacity="0.78" stroke="#F59E0B" stroke-width="1.6"/>
-      <path d="M110,12 Q152,16 188,34 L176,44 Q142,32 106,24 Z" fill="#1D4ED8" fill-opacity="0.78"/>
-      <path d="M30,22 L64,88 L48,96 L14,30 Z" fill="#1D4ED8" fill-opacity="0.78"/>
+      <rect width="310" height="118" fill="url(#sky2)"/>
+      <!-- Arabian Peninsula & Seas Map (Left) -->
+      <path d="M12,18 L110,12 L152,38 L186,34 L204,58 L164,106 L88,110 L32,80 Z" fill="#7C3F2C" fill-opacity="0.72" stroke="#F59E0B" stroke-width="1.5"/>
+      <path d="M116,14 Q158,18 192,36 L180,46 Q146,34 112,26 Z" fill="#1D4ED8" fill-opacity="0.82"/>
+      <path d="M28,24 L62,94 L46,102 L12,32 Z" fill="#1D4ED8" fill-opacity="0.82"/>
+      <!-- Kuwait Radar Blast -->
+      <circle cx="118" cy="27" r="20" fill="#EF4444" fill-opacity="0.32" stroke="#FCA5A5" stroke-width="1.6" stroke-dasharray="4,2"/>
+      <circle cx="118" cy="27" r="6" fill="#FEF08A" stroke="#DC2626" stroke-width="2.2"/>
+      <!-- Jazan Hit & Retaliation Arc -->
+      <circle cx="60" cy="82" r="17" fill="#F97316" fill-opacity="0.36" stroke="#FDBA74" stroke-width="1.6"/>
+      <circle cx="60" cy="82" r="5.5" fill="#FEF08A" stroke="#EA580C" stroke-width="2.2"/>
+      <path d="M68,86 Q94,100 120,94" fill="none" stroke="#FACC15" stroke-width="3" stroke-dasharray="5,3"/>
+      <polygon points="124,93 113,86 115,99" fill="#FACC15"/>
 
-      <!-- Kuwait hit -->
-      <circle cx="114" cy="24" r="17" fill="#EF4444" fill-opacity="0.32" stroke="#FCA5A5" stroke-width="1.6" stroke-dasharray="3,2"/>
-      <circle cx="114" cy="24" r="5.5" fill="#FEF08A" stroke="#DC2626" stroke-width="2"/>
-      <!-- Jazan hit & Yemen retaliation -->
-      <circle cx="62" cy="76" r="15" fill="#F97316" fill-opacity="0.34" stroke="#FDBA74" stroke-width="1.6"/>
-      <circle cx="62" cy="76" r="5.5" fill="#FEF08A" stroke="#EA580C" stroke-width="2"/>
-      <path d="M70,80 Q94,92 118,88" fill="none" stroke="#FACC15" stroke-width="2.6" stroke-dasharray="4,2"/>
-      <polygon points="120,88 110,82 111,94" fill="#FACC15"/>
+      <!-- Right: Oil Refinery Towers & Fire Plume Silhouette -->
+      <g fill="#0F172A" stroke="#FDBA74" stroke-width="1">
+        <rect x="218" y="42" width="14" height="76"/>
+        <rect x="238" y="28" width="12" height="90"/>
+        <rect x="256" y="52" width="22" height="66"/>
+        <rect x="282" y="38" width="14" height="80"/>
+      </g>
+      <!-- Fire & Smoke Glow -->
+      <circle cx="244" cy="22" r="16" fill="#F97316" fill-opacity="0.55"/>
+      <polygon points="244,4 234,26 244,20 254,26" fill="#FEF08A"/>
+      <circle cx="268" cy="36" r="18" fill="#EF4444" fill-opacity="0.45"/>
 
-      <!-- Large 300px-proof Callouts -->
-      <rect x="138" y="9" width="162" height="41" rx="3" fill="#0F172A" fill-opacity="0.94" stroke="#EF4444" stroke-width="1.6"/>
-      <text x="219" y="27" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#FCA5A5">KUWAIT: 2 DEAD</text>
-      <text x="219" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">IRAN DENIES BLAME</text>
-
-      <rect x="138" y="57" width="162" height="42" rx="3" fill="#0F172A" fill-opacity="0.94" stroke="#F97316" stroke-width="1.6"/>
-      <text x="219" y="75" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#FDBA74">JAZAN OIL HIT</text>
-      <text x="219" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">YEMEN STRUCK BACK</text>
+      <!-- Single Crisp Stamp -->
+      <rect x="134" y="84" width="168" height="27" rx="3" fill="#991B1B" stroke="#FEF08A" stroke-width="1.4"/>
+      <text x="218" y="102.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">KUWAIT &amp; JAZAN</text>
     </svg>
     
           <h2 class="hl">Kuwait Drone Kills 2 Italians; Saudi Jazan Refinery Hit</h2>
-          <p class="body">Kuwait &amp; Italy blame Iran (Tehran denies); Jazan strike kills 1 worker, sparking Saudi raids in Yemen. <i>(CNN · Xinhua)</i></p>
+          <p class="body">Kuwait &amp; Italy blame Iran (denied); Saudi strikes Yemen back. <b>(CNN)</b></p>
         </article>
         
         <article class="card" style="border-top:4px solid #B45309;">
           <div class="eyebrow">
             <span class="pin" style="background:#B45309;">3</span>
             <span class="reg" style="color:#B45309;">NORTH AMERICA · WEATHER</span>
-            <span class="badges"><span style="display:inline-block;background:#14532D;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CONFIRMED</span></span>
+            <span class="badges"><span style="display:inline-block;background:#14532D;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CONFIRMED</span></span>
           </div>
           
-    <svg viewBox="0 0 310 108" width="310" height="108" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;border-radius:3px;">
+    <svg viewBox="0 0 310 118" width="310" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:118px;border-radius:3px;">
       <defs>
-        <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#0B132B"/>
-          <stop offset="100%" stop-color="#1E3A5F"/>
+        <linearGradient id="sky3" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#091124"/>
+          <stop offset="60%" stop-color="#1E293B"/>
+          <stop offset="100%" stop-color="#0F3460"/>
         </linearGradient>
       </defs>
-      <rect width="310" height="108" fill="url(#g3)"/>
+      <rect width="310" height="118" fill="url(#sky3)"/>
+      <!-- Swirling Storm Cyclone -->
       <g fill="none">
-        <ellipse cx="68" cy="54" rx="54" ry="39" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="5,3"/>
-        <ellipse cx="68" cy="54" rx="37" ry="26" stroke="#7DD3FC" stroke-width="2.2"/>
-        <ellipse cx="68" cy="54" rx="20" ry="14" stroke="#F59E0B" stroke-width="2.6"/>
+        <ellipse cx="78" cy="54" rx="64" ry="44" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.8" stroke-dasharray="6,3"/>
+        <ellipse cx="78" cy="54" rx="44" ry="30" stroke="#7DD3FC" stroke-width="2.4"/>
+        <ellipse cx="78" cy="54" rx="25" ry="16" stroke="#F59E0B" stroke-width="2.8"/>
       </g>
-      <text x="68" y="59" text-anchor="middle" font-family="Arial,sans-serif" font-size="15.5" font-weight="900" fill="#FDE047">70 MPH</text>
-
-      <!-- Darkened Skyline -->
+      <text x="78" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="900" fill="#FDE047">70 MPH</text>
+      <!-- Driving rain diagonals -->
+      <g stroke="#93C5FD" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="round">
+        <line x1="18" y1="14" x2="36" y2="30"/><line x1="126" y1="12" x2="144" y2="28"/>
+        <line x1="22" y1="86" x2="40" y2="102"/><line x1="114" y1="84" x2="132" y2="100"/>
+      </g>
+      <!-- Manhattan Skyline + Empire State Silhouette -->
       <g fill="#020617" stroke="#64748B" stroke-width="1">
-        <rect x="136" y="54" width="24" height="46"/>
-        <rect x="164" y="40" width="26" height="60"/>
-        <rect x="194" y="58" width="22" height="42"/>
-        <rect x="220" y="34" width="28" height="66"/>
-        <rect x="252" y="50" width="24" height="50"/>
-        <rect x="280" y="44" width="20" height="56"/>
+        <rect x="148" y="56" width="22" height="62"/>
+        <rect x="174" y="40" width="24" height="78"/>
+        <polygon points="214,10 218,32 228,32 232,118 198,118 202,32 212,32" fill="#0F172A" stroke="#94A3B8" stroke-width="1.1"/>
+        <rect x="236" y="48" width="24" height="70"/>
+        <rect x="264" y="34" width="22" height="84"/>
+        <rect x="288" y="58" width="18" height="60"/>
       </g>
-      <polygon points="208,42 194,68 206,68 198,90 222,60 209,60" fill="#FACC15"/>
-
-      <rect x="134" y="8" width="166" height="33" rx="3" fill="#B45309" stroke="#FDE68A" stroke-width="1.5"/>
-      <text x="217" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">~1M POWER OUT</text>
-
-      <rect x="134" y="79" width="166" height="22" rx="3" fill="#0369A1"/>
-      <text x="217" y="94.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="900" fill="#FFFFFF">PARADE POSTPONED</text>
+      <!-- Giant Lightning Bolt -->
+      <polygon points="184,6 164,46 180,46 168,82 204,36 186,36" fill="#FACC15"/>
+      <!-- Single Bold Stamp -->
+      <rect x="144" y="84" width="158" height="27" rx="3" fill="#B45309" stroke="#FEF08A" stroke-width="1.4"/>
+      <text x="223" y="102.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="900" fill="#FFFFFF">~1M POWER OUT</text>
     </svg>
     
-          <h2 class="hl">70 mph Thanksgiving Storm Cuts Power to ~1M in US</h2>
-          <p class="body">East Coast gales &amp; floods disrupt holiday flights and force historic delay of NYC Macy's Parade. <i>(CBS · PBS)</i></p>
+          <h2 class="hl">70 mph US Storm Cuts Power to ~1M, Delays Parade</h2>
+          <p class="body">East Coast gales disrupt flights &amp; postpone NYC Macy's Parade. <b>(CBS)</b></p>
         </article>
         
         <article class="card" style="border-top:4px solid #B91C1C;">
           <div class="eyebrow">
             <span class="pin" style="background:#B91C1C;">4</span>
             <span class="reg" style="color:#B91C1C;">MIDDLE EAST · GAZA</span>
-            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
+            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
           </div>
           
-    <svg viewBox="0 0 310 108" width="310" height="108" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;border-radius:3px;">
+    <svg viewBox="0 0 310 118" width="310" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:118px;border-radius:3px;">
       <defs>
-        <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#3B1219"/>
-          <stop offset="65%" stop-color="#7F1D1D"/>
+        <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#2A0E14"/>
+          <stop offset="55%" stop-color="#7F1D1D"/>
           <stop offset="100%" stop-color="#1C1917"/>
         </linearGradient>
       </defs>
-      <rect width="310" height="108" fill="url(#g4)"/>
-      <!-- Dawn horizon glow -->
-      <circle cx="72" cy="52" r="32" fill="#F97316" fill-opacity="0.35"/>
-      <circle cx="72" cy="52" r="16" fill="#FDBA74" fill-opacity="0.65"/>
-      <!-- City skyline & damaged blocks -->
-      <path d="M8,108 L8,64 L32,56 L32,108 M36,108 L36,48 L66,42 L66,108 M70,108 L70,58 L98,48 L98,108 M102,108 L102,68 L128,62 L128,108" fill="#18181B" stroke="#FCA5A5" stroke-width="1.2"/>
-      <!-- Impact flash -->
-      <polygon points="72,22 77,38 92,38 80,47 85,62 72,53 59,62 64,47 52,38 67,38" fill="#FEF08A" fill-opacity="0.9"/>
-
-      <rect x="136" y="11" width="164" height="39" rx="3" fill="#0F172A" fill-opacity="0.92" stroke="#F87171" stroke-width="1.5"/>
-      <text x="218" y="29" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#FCA5A5">DEIR AL-BALAH</text>
-      <text x="218" y="44.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">ABU NADA KILLED</text>
-
-      <rect x="136" y="58" width="164" height="39" rx="3" fill="#7F1D1D" stroke="#FECACA" stroke-width="1.4"/>
-      <text x="218" y="75.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.5" font-weight="900" fill="#FFFFFF">UN: 600+ AID DEAD</text>
-      <text x="218" y="91" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.2" font-weight="800" fill="#FECACA">WINTER CRISIS WARNED</text>
+      <rect width="310" height="118" fill="url(#sky4)"/>
+      <!-- Dawn Sun Halo -->
+      <circle cx="96" cy="64" r="44" fill="#F97316" fill-opacity="0.35"/>
+      <circle cx="96" cy="64" r="24" fill="#FDBA74" fill-opacity="0.65"/>
+      <!-- Deir al-Balah Mosque Dome, Minaret & Buildings Silhouette -->
+      <path d="M8,118 L8,74 L38,68 L38,118 Z" fill="#18181B" stroke="#FCA5A5" stroke-width="1"/>
+      <path d="M44,118 L44,58 Q68,36 92,58 L92,118 Z" fill="#18181B" stroke="#FCA5A5" stroke-width="1.2"/>
+      <rect x="98" y="32" width="10" height="86" fill="#18181B" stroke="#FCA5A5" stroke-width="1"/>
+      <polygon points="96,32 103,18 110,32" fill="#18181B" stroke="#FCA5A5" stroke-width="1"/>
+      <path d="M116,118 L116,54 L152,46 L152,118 Z" fill="#18181B" stroke="#FCA5A5" stroke-width="1.2"/>
+      <!-- Strike Burst -->
+      <polygon points="134,20 140,36 156,36 143,45 148,60 134,51 120,60 125,45 112,36 128,36" fill="#FEF08A"/>
+      <!-- UN Blue Aid Emblem (Right) -->
+      <circle cx="242" cy="44" r="28" fill="#0369A1" stroke="#BAE6FD" stroke-width="2"/>
+      <rect x="237" y="28" width="10" height="32" rx="1.5" fill="#FFFFFF"/>
+      <rect x="226" y="39" width="32" height="10" rx="1.5" fill="#FFFFFF"/>
+      <!-- Single Bold Stamp -->
+      <rect x="148" y="84" width="154" height="27" rx="3" fill="#0F172A" stroke="#FCA5A5" stroke-width="1.4"/>
+      <text x="225" y="102.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#FCA5A5">GAZA · 600+ AID</text>
     </svg>
     
-          <h2 class="hl">Dawn Strike Kills Gaza Education Deputy Khaled Abu Nada</h2>
-          <p class="body">Israeli strike in Deir al-Balah kills Hamas bureau official &amp; wife; UN OCHA warns &gt;600 aid workers killed. <i>(CNN · UN)</i></p>
+          <h2 class="hl">Dawn Strike Kills Gaza Education Deputy Abu Nada</h2>
+          <p class="body">Strike hits Deir al-Balah; UN warns &gt;600 aid workers killed. <b>(CNN · UN)</b></p>
         </article>
         
         <article class="card" style="border-top:4px solid #0F766E;">
           <div class="eyebrow">
             <span class="pin" style="background:#0F766E;">5</span>
             <span class="reg" style="color:#0F766E;">LATIN AMERICA · TRADE</span>
-            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
+            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
           </div>
           
-    <svg viewBox="0 0 310 108" width="310" height="108" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;border-radius:3px;">
+    <svg viewBox="0 0 310 118" width="310" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:118px;border-radius:3px;">
       <defs>
-        <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#064E3B"/>
+        <linearGradient id="sky5" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#052E2B"/>
           <stop offset="100%" stop-color="#0F766E"/>
         </linearGradient>
       </defs>
-      <rect width="310" height="108" fill="url(#g5)"/>
-      <!-- Left: Colombia drops BRICS -->
-      <rect x="10" y="12" width="138" height="84" rx="4" fill="#0F172A" fill-opacity="0.88" stroke="#F87171" stroke-width="1.6"/>
-      <text x="79" y="33" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="900" fill="#FCA5A5">COLOMBIA</text>
-      <text x="79" y="61" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="900" fill="#FFFFFF">BRICS</text>
-      <line x1="28" y1="41" x2="130" y2="69" stroke="#EF4444" stroke-width="4" stroke-linecap="round"/>
-      <text x="79" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="900" fill="#FECACA">NDB BID DROPPED</text>
+      <rect width="310" height="118" fill="url(#sky5)"/>
+      <!-- Stylized South America Silhouette (Left) -->
+      <path d="M52,12 L94,16 L132,42 L120,76 L86,108 L64,112 L58,82 L38,44 Z" fill="#115E59" stroke="#5EEAD4" stroke-width="1.8"/>
+      <!-- Colombia Pin -->
+      <circle cx="58" cy="28" r="8" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.6"/>
+      <!-- Brazil Highlight -->
+      <circle cx="96" cy="54" r="14" fill="#FACC15" fill-opacity="0.3" stroke="#FACC15" stroke-width="2"/>
+      <circle cx="96" cy="54" r="6" fill="#FACC15"/>
 
-      <!-- Right: Brazil defends PIX -->
-      <rect x="160" y="12" width="140" height="84" rx="4" fill="#042F2E" stroke="#FACC15" stroke-width="1.8"/>
-      <text x="230" y="33" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="900" fill="#FDE047">BRAZIL</text>
-      <rect x="188" y="40" width="84" height="28" rx="4" fill="#14B8A6"/>
-      <text x="230" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="900" fill="#042F2E">PIX</text>
-      <text x="230" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.8" font-weight="900" fill="#99F6E4">DEFIES US TARIFFS</text>
+      <!-- Right: Crisp Visual Pair (BRICS Crossed + PIX Shield) -->
+      <rect x="146" y="12" width="154" height="38" rx="4" fill="#0F172A" stroke="#F87171" stroke-width="1.6"/>
+      <text x="223" y="37" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="900" fill="#FFFFFF">BRICS</text>
+      <line x1="168" y1="18" x2="278" y2="44" stroke="#EF4444" stroke-width="4.5" stroke-linecap="round"/>
+
+      <rect x="146" y="60" width="154" height="48" rx="4" fill="#042F2E" stroke="#FACC15" stroke-width="1.8"/>
+      <rect x="160" y="68" width="52" height="32" rx="4" fill="#14B8A6"/>
+      <text x="186" y="90" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="900" fill="#042F2E">PIX</text>
+      <text x="256" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="900" fill="#FDE047">BRAZIL</text>
+      <text x="256" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="900" fill="#99F6E4">HOLDS</text>
     </svg>
     
-          <h2 class="hl">Colombia Drops BRICS Bid; Brazil Defies US Pix Tariffs</h2>
-          <p class="body">Bogotá halts BRICS &amp; NDB entry; Brasília rejects US tariff pressure over its Pix instant payments. <i>(Gov.br · SociedadMedia)</i></p>
+          <h2 class="hl">Colombia Drops BRICS Bid; Brazil Defies US Tariffs</h2>
+          <p class="body">Bogotá halts BRICS bank push; Brasília defends Pix payments. <b>(Gov.br)</b></p>
         </article>
         
         <article class="card" style="border-top:4px solid #C2410C;">
           <div class="eyebrow">
             <span class="pin" style="background:#C2410C;">6</span>
-            <span class="reg" style="color:#C2410C;">SOUTHEAST ASIA · MARKETS</span>
-            <span class="badges"><span style="display:inline-block;background:#14532D;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CONFIRMED</span></span>
+            <span class="reg" style="color:#C2410C;">SE ASIA · MARKETS</span>
+            <span class="badges"><span style="display:inline-block;background:#14532D;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CONFIRMED</span></span>
           </div>
           
-    <svg viewBox="0 0 310 108" width="310" height="108" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;border-radius:3px;">
+    <svg viewBox="0 0 310 118" width="310" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:118px;border-radius:3px;">
       <defs>
-        <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#431407"/>
+        <linearGradient id="sky6" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#3B0F06"/>
           <stop offset="100%" stop-color="#9A3412"/>
         </linearGradient>
       </defs>
-      <rect width="310" height="108" fill="url(#g6)"/>
-      <!-- Grid & plunging FX line -->
+      <rect width="310" height="118" fill="url(#sky6)"/>
+      <!-- Subtle chart grid -->
       <g stroke="#FDBA74" stroke-opacity="0.22" stroke-width="1">
-        <line x1="0" y1="27" x2="310" y2="27"/><line x1="0" y1="54" x2="310" y2="54"/><line x1="0" y1="81" x2="310" y2="81"/>
+        <line x1="0" y1="30" x2="310" y2="30"/><line x1="0" y1="60" x2="310" y2="60"/><line x1="0" y1="90" x2="310" y2="90"/>
       </g>
-      <polyline points="14,22 52,29 90,38 128,46 164,62 204,78 240,92" fill="none" stroke="#FACC15" stroke-width="4.2" stroke-linecap="round"/>
-      <polygon points="246,95 228,94 240,80" fill="#FACC15"/>
-
-      <rect x="136" y="10" width="164" height="44" rx="3" fill="#0F172A" fill-opacity="0.92" stroke="#FB923C" stroke-width="1.6"/>
-      <text x="218" y="31" text-anchor="middle" font-family="Arial,sans-serif" font-size="18.5" font-weight="900" fill="#FACC15">Rp 18,400</text>
-      <text x="218" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">ALL-TIME LOW / USD</text>
-
-      <rect x="14" y="68" width="142" height="28" rx="3" fill="#7C2D12" stroke="#FED7AA" stroke-width="1.3"/>
-      <text x="85" y="86.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="12.5" font-weight="900" fill="#FFFFFF">BI INTERVENES</text>
+      <!-- Jakarta Monas Tower & Skyline Silhouette (Left) -->
+      <g fill="#1C0A06" stroke="#FB923C" stroke-opacity="0.65" stroke-width="1">
+        <rect x="16" y="64" width="22" height="54"/>
+        <rect x="42" y="50" width="20" height="68"/>
+        <!-- Monas Obelisk -->
+        <polygon points="82,16 86,28 84,82 96,92 68,92 80,82 78,28" fill="#1C0A06" stroke="#FACC15" stroke-width="1.3"/>
+        <circle cx="82" cy="14" r="4" fill="#FACC15"/>
+        <rect x="104" y="60" width="24" height="58"/>
+      </g>
+      <!-- Dramatic Plunging FX Line -->
+      <polyline points="124,20 162,30 196,46 232,64 278,98" fill="none" stroke="#FACC15" stroke-width="5" stroke-linecap="round"/>
+      <polygon points="286,104 265,102 278,86" fill="#FACC15"/>
+      <!-- Bold Stamp -->
+      <rect x="142" y="10" width="158" height="40" rx="3" fill="#0F172A" fill-opacity="0.92" stroke="#FACC15" stroke-width="1.6"/>
+      <text x="221" y="37" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="900" fill="#FACC15">Rp 18,400</text>
     </svg>
     
-          <h2 class="hl">Indonesian Rupiah Hits Record Low Past Rp 18,400/USD</h2>
-          <p class="body">Currency hits historic trough on Fed rate jitters &amp; MSCI review caution; Bank Indonesia intervenes. <i>(Kompas · BI)</i></p>
+          <h2 class="hl">Indonesian Rupiah Hits Record Low Past Rp 18,400</h2>
+          <p class="body">Currency hits historic trough on dollar surge; BI intervenes. <b>(Kompas)</b></p>
         </article>
         
         <article class="card" style="border-top:4px solid #15803D;">
           <div class="eyebrow">
             <span class="pin" style="background:#15803D;">7</span>
             <span class="reg" style="color:#15803D;">SUB-SAHARAN AFRICA</span>
-            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
+            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
           </div>
           
-    <svg viewBox="0 0 310 108" width="310" height="108" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;border-radius:3px;">
+    <svg viewBox="0 0 310 118" width="310" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:118px;border-radius:3px;">
       <defs>
-        <linearGradient id="g7" x1="0" y1="0" x2="1" y2="1">
+        <linearGradient id="sky7" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0%" stop-color="#052E16"/>
-          <stop offset="100%" stop-color="#166534"/>
+          <stop offset="100%" stop-color="#14532D"/>
         </linearGradient>
       </defs>
-      <rect width="310" height="108" fill="url(#g7)"/>
-      <!-- Horn of Africa stylized map -->
-      <path d="M22,16 L84,18 L128,48 L96,94 L30,84 L18,48 Z" fill="#15803D" stroke="#86EFAC" stroke-width="1.8"/>
-      <!-- Red Sea strip -->
-      <path d="M84,8 L138,44 L128,50 L74,14 Z" fill="#1D4ED8" fill-opacity="0.8"/>
-      <!-- Badme Flashpoint Border -->
-      <line x1="40" y1="30" x2="90" y2="38" stroke="#EF4444" stroke-width="3.2" stroke-dasharray="5,3"/>
-      <circle cx="65" cy="34" r="11" fill="#EF4444" fill-opacity="0.35" stroke="#FEF08A" stroke-width="1.6"/>
-      <circle cx="65" cy="34" r="4.5" fill="#FEF08A"/>
-
-      <rect x="136" y="10" width="164" height="40" rx="3" fill="#0F172A" fill-opacity="0.92" stroke="#86EFAC" stroke-width="1.5"/>
-      <text x="218" y="28.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#86EFAC">ETHIOPIA · ABIY</text>
-      <text x="218" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">NO ERITREA INVASION</text>
-
-      <rect x="136" y="57" width="164" height="40" rx="3" fill="#991B1B" stroke="#FCA5A5" stroke-width="1.4"/>
-      <text x="218" y="75.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.5" font-weight="900" fill="#FFFFFF">BADME CLASHES</text>
-      <text x="218" y="91" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.2" font-weight="800" fill="#FECACA">BORDER TENSION RISES</text>
+      <rect width="310" height="118" fill="url(#sky7)"/>
+      <!-- Red Sea & Gulf of Aden Water -->
+      <path d="M120,0 L216,60 L310,48 L310,0 Z" fill="#0C4A6E" fill-opacity="0.85"/>
+      <!-- Horn of Africa Landmass -->
+      <path d="M10,12 L120,10 L196,56 L154,114 L42,108 L10,64 Z" fill="#15803D" stroke="#86EFAC" stroke-width="2"/>
+      <!-- Eritrea Coastline Strip -->
+      <path d="M70,10 L120,10 L166,40 L146,48 L96,26 Z" fill="#166534" stroke="#FDE047" stroke-width="1.4"/>
+      <!-- Glowing Badme Flashpoint -->
+      <line x1="68" y1="30" x2="132" y2="42" stroke="#EF4444" stroke-width="3.6" stroke-dasharray="6,3"/>
+      <circle cx="100" cy="36" r="16" fill="#EF4444" fill-opacity="0.38" stroke="#FEF08A" stroke-width="1.8"/>
+      <circle cx="100" cy="36" r="5.5" fill="#FEF08A"/>
+      <!-- Single Bold Stamp -->
+      <rect x="148" y="84" width="154" height="27" rx="3" fill="#0F172A" stroke="#86EFAC" stroke-width="1.4"/>
+      <text x="225" y="102.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#86EFAC">BADME BORDER</text>
     </svg>
     
-          <h2 class="hl">Ethiopia's Abiy Rules Out Eritrea Invasion Amid Clashes</h2>
-          <p class="body">PM tells parliament Addis Ababa won't invade for sea access, warning Asmara as Badme fighting flares. <i>(AfricaConf)</i></p>
+          <h2 class="hl">Ethiopia Rules Out Eritrea Invasion Amid Clashes</h2>
+          <p class="body">PM Abiy warns Asmara as border fighting flares near Badme. <b>(AfricaConf)</b></p>
         </article>
         
         <article class="card" style="border-top:4px solid #1D4ED8;">
           <div class="eyebrow">
             <span class="pin" style="background:#1D4ED8;">8</span>
             <span class="reg" style="color:#1D4ED8;">EUROPE · SCIENCE</span>
-            <span class="badges"><span style="display:inline-block;background:#14532D;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CONFIRMED</span></span>
+            <span class="badges"><span style="display:inline-block;background:#14532D;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">CONFIRMED</span></span>
           </div>
           
-    <svg viewBox="0 0 310 108" width="310" height="108" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;border-radius:3px;">
+    <svg viewBox="0 0 310 118" width="310" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:118px;border-radius:3px;">
       <defs>
-        <linearGradient id="g8" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#0F172A"/>
+        <linearGradient id="sky8" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#08132B"/>
           <stop offset="100%" stop-color="#1E3A8A"/>
         </linearGradient>
+        <radialGradient id="xray8" cx="44%" cy="46%" r="48%">
+          <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+          <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+        </radialGradient>
       </defs>
-      <rect width="310" height="108" fill="url(#g8)"/>
-      <!-- Synchrotron X-ray glow + Aquatic Skeleton -->
-      <ellipse cx="76" cy="48" rx="60" ry="34" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-width="1.4" stroke-dasharray="4,3"/>
-      <path d="M22,52 Q52,22 94,38 Q112,46 126,38" fill="none" stroke="#E0F2FE" stroke-width="3.6" stroke-linecap="round"/>
-      <line x1="42" y1="36" x2="36" y2="62" stroke="#93C5FD" stroke-width="2.2"/>
-      <line x1="58" y1="31" x2="55" y2="60" stroke="#93C5FD" stroke-width="2.2"/>
-      <line x1="74" y1="33" x2="74" y2="60" stroke="#93C5FD" stroke-width="2.2"/>
-      <line x1="90" y1="38" x2="92" y2="58" stroke="#93C5FD" stroke-width="2.2"/>
-      <circle cx="114" cy="39" r="5" fill="#FACC15"/>
-      <!-- Water waves underneath -->
-      <path d="M12,86 Q34,78 56,86 Q78,94 100,86 Q122,78 138,86" fill="none" stroke="#38BDF8" stroke-width="2.8"/>
-
-      <rect x="142" y="10" width="158" height="40" rx="3" fill="#0C4A6E" stroke="#7DD3FC" stroke-width="1.5"/>
-      <text x="221" y="28.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14.5" font-weight="900" fill="#FACC15">345M-YR FOSSIL</text>
-      <text x="221" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">X-RAY FINDS GILLS</text>
-
-      <rect x="142" y="57" width="158" height="40" rx="3" fill="#1E3A8A" stroke="#93C5FD" stroke-width="1.4"/>
-      <text x="221" y="75.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">AQUATIC, NOT</text>
-      <text x="221" y="91" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="900" fill="#BAE6FD">LAND REPTILE</text>
+      <rect width="310" height="118" fill="url(#sky8)"/>
+      <rect width="310" height="118" fill="url(#xray8)"/>
+      <!-- X-ray Scanner Rings -->
+      <ellipse cx="136" cy="52" rx="112" ry="38" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <!-- Prehistoric Aquatic Tetrapod Skeleton (Spine, Ribs, Gill Arches, Skull) -->
+      <path d="M24,60 Q68,26 128,44 Q168,54 202,42" fill="none" stroke="#E0F2FE" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Rib cage -->
+      <g stroke="#93C5FD" stroke-width="2.4" stroke-linecap="round">
+        <line x1="58" y1="42" x2="50" y2="68"/><line x1="76" y1="36" x2="72" y2="66"/>
+        <line x1="94" y1="36" x2="94" y2="68"/><line x1="112" y1="40" x2="114" y2="70"/>
+        <line x1="130" y1="45" x2="132" y2="70"/>
+      </g>
+      <!-- Highlighted Bone Gill Arches (Gold) -->
+      <g stroke="#FACC15" stroke-width="2.8" fill="none">
+        <path d="M150,40 Q158,52 150,64"/><path d="M160,38 Q168,52 160,64"/><path d="M170,38 Q178,52 170,64"/>
+      </g>
+      <!-- Skull + Eye -->
+      <ellipse cx="198" cy="43" rx="18" ry="11" fill="#BAE6FD" fill-opacity="0.35" stroke="#E0F2FE" stroke-width="2.2"/>
+      <circle cx="204" cy="40" r="3.5" fill="#FACC15"/>
+      <!-- Aquatic Ocean Waves -->
+      <path d="M10,96 Q38,86 66,96 Q94,106 122,96 Q150,86 178,96" fill="none" stroke="#38BDF8" stroke-width="3"/>
+      <!-- Single Bold Stamp -->
+      <rect x="164" y="84" width="138" height="27" rx="3" fill="#0C4A6E" stroke="#7DD3FC" stroke-width="1.4"/>
+      <text x="233" y="102.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#FACC15">345M-YR GILLS</text>
     </svg>
     
-          <h2 class="hl">345M-Yr Scottish Fossil 'Lizzie' Ruled Aquatic, Not Reptile</h2>
-          <p class="body">Oxford &amp; AMNH X-ray scans of <i>Westlothiana</i> uncover hidden bone gills, rewriting land evolution. <i>(ScienceDaily)</i></p>
+          <h2 class="hl">345M-Yr Scottish Fossil Ruled Aquatic, Not Reptile</h2>
+          <p class="body">Oxford X-ray scans of <i>Westlothiana</i> uncover bone gills. <b>(ScienceDaily)</b></p>
         </article>
         
         <article class="card" style="border-top:4px solid #0369A1;">
           <div class="eyebrow">
             <span class="pin" style="background:#0369A1;">9</span>
             <span class="reg" style="color:#0369A1;">SOUTH ASIA · FINANCE</span>
-            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.4px;font-weight:900;padding:2px 6px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
+            <span class="badges"><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:10px;font-weight:900;padding:2px 6.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">OFFICIAL</span></span>
           </div>
           
-    <svg viewBox="0 0 310 108" width="310" height="108" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;border-radius:3px;">
+    <svg viewBox="0 0 310 118" width="310" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:118px;border-radius:3px;">
       <defs>
-        <linearGradient id="g9" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#082F49"/>
-          <stop offset="100%" stop-color="#0369A1"/>
+        <linearGradient id="sky9" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#07273E"/>
+          <stop offset="100%" stop-color="#0284C7"/>
         </linearGradient>
       </defs>
-      <rect width="310" height="108" fill="url(#g9)"/>
-      <!-- Rising Infrastructure & Bond Growth Bars -->
-      <rect x="18" y="64" width="20" height="34" rx="2" fill="#38BDF8"/>
-      <rect x="44" y="50" width="20" height="48" rx="2" fill="#0EA5E9"/>
-      <rect x="70" y="34" width="20" height="64" rx="2" fill="#7DD3FC"/>
-      <rect x="96" y="16" width="20" height="82" rx="2" fill="#FACC15"/>
-      <polyline points="28,58 54,44 80,28 106,10" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-dasharray="3,2"/>
-
-      <rect x="132" y="10" width="168" height="40" rx="3" fill="#0F172A" fill-opacity="0.92" stroke="#38BDF8" stroke-width="1.5"/>
-      <text x="216" y="28.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14.5" font-weight="900" fill="#7DD3FC">WORLD BANK</text>
-      <text x="216" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="900" fill="#FFFFFF">INDIA UPLIFT DEAL</text>
-
-      <rect x="132" y="57" width="168" height="40" rx="3" fill="#075985" stroke="#BAE6FD" stroke-width="1.4"/>
-      <text x="216" y="75.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.5" font-weight="900" fill="#FACC15">INFRA BONDS</text>
-      <text x="216" y="91" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">CLEAN ENERGY &amp; CITIES</text>
+      <rect width="310" height="118" fill="url(#sky9)"/>
+      <!-- Rising Bond-Market Growth Pillars (Left) -->
+      <rect x="16" y="72" width="22" height="46" rx="2" fill="#38BDF8"/>
+      <rect x="44" y="54" width="22" height="64" rx="2" fill="#0EA5E9"/>
+      <rect x="72" y="36" width="22" height="82" rx="2" fill="#7DD3FC"/>
+      <rect x="100" y="16" width="24" height="102" rx="2" fill="#FACC15"/>
+      <polyline points="26,64 54,46 82,28 112,10" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-dasharray="4,2"/>
+      <!-- Clean Energy Wind Turbines & Metro Skyline (Right) -->
+      <g stroke="#E0F2FE" stroke-width="2.2" stroke-linecap="round">
+        <line x1="176" y1="42" x2="176" y2="110"/>
+        <line x1="176" y1="42" x2="160" y2="26"/><line x1="176" y1="42" x2="196" y2="34"/><line x1="176" y1="42" x2="172" y2="62"/>
+        <line x1="234" y1="34" x2="234" y2="110"/>
+        <line x1="234" y1="34" x2="216" y2="18"/><line x1="234" y1="34" x2="254" y2="26"/><line x1="234" y1="34" x2="230" y2="56"/>
+      </g>
+      <circle cx="176" cy="42" r="3.5" fill="#FACC15"/><circle cx="234" cy="34" r="3.5" fill="#FACC15"/>
+      <!-- Solar Roofs Silhouette -->
+      <polygon points="256,74 298,58 298,118 256,118" fill="#0F172A" stroke="#7DD3FC" stroke-width="1.2"/>
+      <!-- Single Bold Stamp -->
+      <rect x="148" y="84" width="154" height="27" rx="3" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4"/>
+      <text x="225" y="102.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="900" fill="#7DD3FC">INDIA UPLIFT</text>
     </svg>
     
-          <h2 class="hl">World Bank Approves India UPLIFT Infrastructure Deal</h2>
-          <p class="body">Board clears financing &amp; guarantee package for India's bond market, clean energy &amp; urban growth. <i>(World Bank)</i></p>
+          <h2 class="hl">World Bank Approves India UPLIFT Infra Bond Deal</h2>
+          <p class="body">Financing clears private capital for clean energy &amp; cities. <b>(World Bank)</b></p>
         </article>
         
   </section>
 
   <section class="bottom">
     <div class="map-box">
-      <div class="panel-hdr"><span>WORLD MAP · PINS 1–9</span><span style="color:#475569;font-size:8.6px;">ALL 7 CONTINENTS</span></div>
+      <div class="panel-hdr"><span>WORLD MAP · PINS 1–9</span><span style="color:#475569;font-size:9px;">7 CONTINENTS</span></div>
       
-    <svg viewBox="0 0 300 118" width="300" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;background:#E5DEC9;border:1.2px solid #94A3B8;border-radius:3px;">
-      <g stroke="#CFC5B0" stroke-width="0.6" stroke-dasharray="2,2">
+    <svg viewBox="0 0 300 118" width="300" height="118" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:112px;background:#E5DEC9;border:1.3px solid #94A3B8;border-radius:3px;">
+      <g stroke="#CFC5B0" stroke-width="0.65" stroke-dasharray="2,2">
         <line x1="0" y1="35" x2="300" y2="35"/><line x1="0" y1="70" x2="300" y2="70"/>
         <line x1="100" y1="0" x2="100" y2="118"/><line x1="200" y1="0" x2="200" y2="118"/>
       </g>
-      <g><circle cx="25" cy="18" r="1.55" fill="#1E293B"/><circle cx="30" cy="13" r="1.55" fill="#1E293B"/><circle cx="30" cy="18" r="1.55" fill="#1E293B"/><circle cx="35" cy="13" r="1.55" fill="#1E293B"/><circle cx="35" cy="18" r="1.55" fill="#1E293B"/><circle cx="35" cy="23" r="1.55" fill="#1E293B"/><circle cx="40" cy="13" r="1.55" fill="#1E293B"/><circle cx="40" cy="18" r="1.55" fill="#1E293B"/><circle cx="40" cy="23" r="1.55" fill="#1E293B"/><circle cx="45" cy="13" r="1.55" fill="#1E293B"/><circle cx="45" cy="18" r="1.55" fill="#1E293B"/><circle cx="45" cy="23" r="1.55" fill="#1E293B"/><circle cx="45" cy="28" r="1.55" fill="#1E293B"/><circle cx="50" cy="13" r="1.55" fill="#1E293B"/><circle cx="50" cy="18" r="1.55" fill="#1E293B"/><circle cx="50" cy="23" r="1.55" fill="#1E293B"/><circle cx="50" cy="28" r="1.55" fill="#1E293B"/><circle cx="50" cy="33" r="1.55" fill="#1E293B"/><circle cx="55" cy="18" r="1.55" fill="#1E293B"/><circle cx="55" cy="23" r="1.55" fill="#1E293B"/><circle cx="55" cy="28" r="1.55" fill="#1E293B"/><circle cx="55" cy="33" r="1.55" fill="#1E293B"/><circle cx="55" cy="38" r="1.55" fill="#1E293B"/><circle cx="60" cy="18" r="1.55" fill="#1E293B"/><circle cx="60" cy="23" r="1.55" fill="#1E293B"/><circle cx="60" cy="28" r="1.55" fill="#1E293B"/><circle cx="60" cy="33" r="1.55" fill="#1E293B"/><circle cx="60" cy="38" r="1.55" fill="#1E293B"/><circle cx="60" cy="43" r="1.55" fill="#1E293B"/><circle cx="65" cy="18" r="1.55" fill="#1E293B"/><circle cx="65" cy="23" r="1.55" fill="#1E293B"/><circle cx="65" cy="28" r="1.55" fill="#1E293B"/><circle cx="65" cy="33" r="1.55" fill="#1E293B"/><circle cx="65" cy="38" r="1.55" fill="#1E293B"/><circle cx="65" cy="43" r="1.55" fill="#1E293B"/><circle cx="65" cy="53" r="1.55" fill="#1E293B"/><circle cx="70" cy="18" r="1.55" fill="#1E293B"/><circle cx="70" cy="23" r="1.55" fill="#1E293B"/><circle cx="70" cy="28" r="1.55" fill="#1E293B"/><circle cx="70" cy="33" r="1.55" fill="#1E293B"/><circle cx="70" cy="38" r="1.55" fill="#1E293B"/><circle cx="70" cy="43" r="1.55" fill="#1E293B"/><circle cx="70" cy="53" r="1.55" fill="#1E293B"/><circle cx="75" cy="18" r="1.55" fill="#1E293B"/><circle cx="75" cy="23" r="1.55" fill="#1E293B"/><circle cx="75" cy="28" r="1.55" fill="#1E293B"/><circle cx="75" cy="33" r="1.55" fill="#1E293B"/><circle cx="75" cy="38" r="1.55" fill="#1E293B"/><circle cx="75" cy="43" r="1.55" fill="#1E293B"/><circle cx="80" cy="23" r="1.55" fill="#1E293B"/><circle cx="80" cy="28" r="1.55" fill="#1E293B"/><circle cx="80" cy="33" r="1.55" fill="#1E293B"/><circle cx="80" cy="38" r="1.55" fill="#1E293B"/><circle cx="80" cy="43" r="1.55" fill="#1E293B"/><circle cx="85" cy="23" r="1.55" fill="#1E293B"/><circle cx="85" cy="28" r="1.55" fill="#1E293B"/><circle cx="85" cy="33" r="1.55" fill="#1E293B"/><circle cx="85" cy="38" r="1.55" fill="#1E293B"/><circle cx="85" cy="63" r="1.55" fill="#1E293B"/><circle cx="85" cy="68" r="1.55" fill="#1E293B"/><circle cx="85" cy="73" r="1.55" fill="#1E293B"/><circle cx="90" cy="28" r="1.55" fill="#1E293B"/><circle cx="90" cy="63" r="1.55" fill="#1E293B"/><circle cx="90" cy="68" r="1.55" fill="#1E293B"/><circle cx="90" cy="73" r="1.55" fill="#1E293B"/><circle cx="90" cy="78" r="1.55" fill="#1E293B"/><circle cx="90" cy="83" r="1.55" fill="#1E293B"/><circle cx="90" cy="88" r="1.55" fill="#1E293B"/><circle cx="90" cy="93" r="1.55" fill="#1E293B"/><circle cx="90" cy="98" r="1.55" fill="#1E293B"/><circle cx="90" cy="103" r="1.55" fill="#1E293B"/><circle cx="95" cy="28" r="1.55" fill="#1E293B"/><circle cx="95" cy="58" r="1.55" fill="#1E293B"/><circle cx="95" cy="63" r="1.55" fill="#1E293B"/><circle cx="95" cy="68" r="1.55" fill="#1E293B"/><circle cx="95" cy="73" r="1.55" fill="#1E293B"/><circle cx="95" cy="78" r="1.55" fill="#1E293B"/><circle cx="95" cy="83" r="1.55" fill="#1E293B"/><circle cx="95" cy="88" r="1.55" fill="#1E293B"/><circle cx="95" cy="93" r="1.55" fill="#1E293B"/><circle cx="95" cy="98" r="1.55" fill="#1E293B"/><circle cx="100" cy="63" r="1.55" fill="#1E293B"/><circle cx="100" cy="68" r="1.55" fill="#1E293B"/><circle cx="100" cy="73" r="1.55" fill="#1E293B"/><circle cx="100" cy="78" r="1.55" fill="#1E293B"/><circle cx="100" cy="83" r="1.55" fill="#1E293B"/><circle cx="100" cy="88" r="1.55" fill="#1E293B"/><circle cx="100" cy="93" r="1.55" fill="#1E293B"/><circle cx="105" cy="13" r="1.55" fill="#1E293B"/><circle cx="105" cy="18" r="1.55" fill="#1E293B"/><circle cx="105" cy="68" r="1.55" fill="#1E293B"/><circle cx="105" cy="73" r="1.55" fill="#1E293B"/><circle cx="105" cy="78" r="1.55" fill="#1E293B"/><circle cx="105" cy="83" r="1.55" fill="#1E293B"/><circle cx="105" cy="88" r="1.55" fill="#1E293B"/><circle cx="110" cy="13" r="1.55" fill="#1E293B"/><circle cx="110" cy="18" r="1.55" fill="#1E293B"/><circle cx="110" cy="68" r="1.55" fill="#1E293B"/><circle cx="110" cy="73" r="1.55" fill="#1E293B"/><circle cx="110" cy="78" r="1.55" fill="#1E293B"/><circle cx="110" cy="83" r="1.55" fill="#1E293B"/><circle cx="115" cy="13" r="1.55" fill="#1E293B"/><circle cx="115" cy="73" r="1.55" fill="#1E293B"/><circle cx="120" cy="8" r="1.55" fill="#1E293B"/><circle cx="120" cy="13" r="1.55" fill="#1E293B"/><circle cx="135" cy="48" r="1.55" fill="#1E293B"/><circle cx="135" cy="53" r="1.55" fill="#1E293B"/><circle cx="140" cy="33" r="1.55" fill="#1E293B"/><circle cx="140" cy="43" r="1.55" fill="#1E293B"/><circle cx="140" cy="48" r="1.55" fill="#1E293B"/><circle cx="140" cy="53" r="1.55" fill="#1E293B"/><circle cx="140" cy="58" r="1.55" fill="#1E293B"/><circle cx="145" cy="23" r="1.55" fill="#1E293B"/><circle cx="145" cy="33" r="1.55" fill="#1E293B"/><circle cx="145" cy="43" r="1.55" fill="#1E293B"/><circle cx="145" cy="48" r="1.55" fill="#1E293B"/><circle cx="145" cy="53" r="1.55" fill="#1E293B"/><circle cx="145" cy="58" r="1.55" fill="#1E293B"/><circle cx="150" cy="23" r="1.55" fill="#1E293B"/><circle cx="150" cy="28" r="1.55" fill="#1E293B"/><circle cx="150" cy="38" r="1.55" fill="#1E293B"/><circle cx="150" cy="43" r="1.55" fill="#1E293B"/><circle cx="150" cy="48" r="1.55" fill="#1E293B"/><circle cx="150" cy="53" r="1.55" fill="#1E293B"/><circle cx="150" cy="58" r="1.55" fill="#1E293B"/><circle cx="155" cy="18" r="1.55" fill="#1E293B"/><circle cx="155" cy="23" r="1.55" fill="#1E293B"/><circle cx="155" cy="28" r="1.55" fill="#1E293B"/><circle cx="155" cy="38" r="1.55" fill="#1E293B"/><circle cx="155" cy="43" r="1.55" fill="#1E293B"/><circle cx="155" cy="48" r="1.55" fill="#1E293B"/><circle cx="155" cy="53" r="1.55" fill="#1E293B"/><circle cx="155" cy="58" r="1.55" fill="#1E293B"/><circle cx="155" cy="63" r="1.55" fill="#1E293B"/><circle cx="155" cy="68" r="1.55" fill="#1E293B"/><circle cx="155" cy="73" r="1.55" fill="#1E293B"/><circle cx="160" cy="18" r="1.55" fill="#1E293B"/><circle cx="160" cy="23" r="1.55" fill="#1E293B"/><circle cx="160" cy="28" r="1.55" fill="#1E293B"/><circle cx="160" cy="43" r="1.55" fill="#1E293B"/><circle cx="160" cy="48" r="1.55" fill="#1E293B"/><circle cx="160" cy="53" r="1.55" fill="#1E293B"/><circle cx="160" cy="58" r="1.55" fill="#1E293B"/><circle cx="160" cy="63" r="1.55" fill="#1E293B"/><circle cx="160" cy="68" r="1.55" fill="#1E293B"/><circle cx="160" cy="73" r="1.55" fill="#1E293B"/><circle cx="160" cy="78" r="1.55" fill="#1E293B"/><circle cx="160" cy="83" r="1.55" fill="#1E293B"/><circle cx="160" cy="88" r="1.55" fill="#1E293B"/><circle cx="165" cy="13" r="1.55" fill="#1E293B"/><circle cx="165" cy="18" r="1.55" fill="#1E293B"/><circle cx="165" cy="23" r="1.55" fill="#1E293B"/><circle cx="165" cy="28" r="1.55" fill="#1E293B"/><circle cx="165" cy="33" r="1.55" fill="#1E293B"/><circle cx="165" cy="43" r="1.55" fill="#1E293B"/><circle cx="165" cy="48" r="1.55" fill="#1E293B"/><circle cx="165" cy="53" r="1.55" fill="#1E293B"/><circle cx="165" cy="58" r="1.55" fill="#1E293B"/><circle cx="165" cy="63" r="1.55" fill="#1E293B"/><circle cx="165" cy="68" r="1.55" fill="#1E293B"/><circle cx="165" cy="73" r="1.55" fill="#1E293B"/><circle cx="165" cy="78" r="1.55" fill="#1E293B"/><circle cx="165" cy="83" r="1.55" fill="#1E293B"/><circle cx="165" cy="88" r="1.55" fill="#1E293B"/><circle cx="170" cy="13" r="1.55" fill="#1E293B"/><circle cx="170" cy="18" r="1.55" fill="#1E293B"/><circle cx="170" cy="23" r="1.55" fill="#1E293B"/><circle cx="170" cy="28" r="1.55" fill="#1E293B"/><circle cx="170" cy="33" r="1.55" fill="#1E293B"/><circle cx="170" cy="43" r="1.55" fill="#1E293B"/><circle cx="170" cy="48" r="1.55" fill="#1E293B"/><circle cx="170" cy="53" r="1.55" fill="#1E293B"/><circle cx="170" cy="58" r="1.55" fill="#1E293B"/><circle cx="170" cy="63" r="1.55" fill="#1E293B"/><circle cx="170" cy="68" r="1.55" fill="#1E293B"/><circle cx="170" cy="73" r="1.55" fill="#1E293B"/><circle cx="170" cy="78" r="1.55" fill="#1E293B"/><circle cx="170" cy="83" r="1.55" fill="#1E293B"/><circle cx="170" cy="88" r="1.55" fill="#1E293B"/><circle cx="175" cy="13" r="1.55" fill="#1E293B"/><circle cx="175" cy="18" r="1.55" fill="#1E293B"/><circle cx="175" cy="23" r="1.55" fill="#1E293B"/><circle cx="175" cy="28" r="1.55" fill="#1E293B"/><circle cx="175" cy="43" r="1.55" fill="#1E293B"/><circle cx="175" cy="48" r="1.55" fill="#1E293B"/><circle cx="175" cy="53" r="1.55" fill="#1E293B"/><circle cx="175" cy="58" r="1.55" fill="#1E293B"/><circle cx="175" cy="63" r="1.55" fill="#1E293B"/><circle cx="175" cy="68" r="1.55" fill="#1E293B"/><circle cx="175" cy="73" r="1.55" fill="#1E293B"/><circle cx="175" cy="78" r="1.55" fill="#1E293B"/><circle cx="175" cy="83" r="1.55" fill="#1E293B"/><circle cx="180" cy="13" r="1.55" fill="#1E293B"/><circle cx="180" cy="18" r="1.55" fill="#1E293B"/><circle cx="180" cy="23" r="1.55" fill="#1E293B"/><circle cx="180" cy="28" r="1.55" fill="#1E293B"/><circle cx="180" cy="43" r="1.55" fill="#1E293B"/><circle cx="180" cy="48" r="1.55" fill="#1E293B"/><circle cx="180" cy="53" r="1.55" fill="#1E293B"/><circle cx="180" cy="58" r="1.55" fill="#1E293B"/><circle cx="180" cy="63" r="1.55" fill="#1E293B"/><circle cx="185" cy="13" r="1.55" fill="#1E293B"/><circle cx="185" cy="18" r="1.55" fill="#1E293B"/><circle cx="185" cy="23" r="1.55" fill="#1E293B"/><circle cx="185" cy="28" r="1.55" fill="#1E293B"/><circle cx="185" cy="33" r="1.55" fill="#1E293B"/><circle cx="185" cy="38" r="1.55" fill="#1E293B"/><circle cx="185" cy="43" r="1.55" fill="#1E293B"/><circle cx="185" cy="48" r="1.55" fill="#1E293B"/><circle cx="185" cy="53" r="1.55" fill="#1E293B"/><circle cx="185" cy="58" r="1.55" fill="#1E293B"/><circle cx="190" cy="18" r="1.55" fill="#1E293B"/><circle cx="190" cy="23" r="1.55" fill="#1E293B"/><circle cx="190" cy="28" r="1.55" fill="#1E293B"/><circle cx="190" cy="33" r="1.55" fill="#1E293B"/><circle cx="190" cy="38" r="1.55" fill="#1E293B"/><circle cx="190" cy="43" r="1.55" fill="#1E293B"/><circle cx="190" cy="48" r="1.55" fill="#1E293B"/><circle cx="190" cy="53" r="1.55" fill="#1E293B"/><circle cx="195" cy="18" r="1.55" fill="#1E293B"/><circle cx="195" cy="23" r="1.55" fill="#1E293B"/><circle cx="195" cy="28" r="1.55" fill="#1E293B"/><circle cx="195" cy="33" r="1.55" fill="#1E293B"/><circle cx="195" cy="38" r="1.55" fill="#1E293B"/><circle cx="195" cy="43" r="1.55" fill="#1E293B"/><circle cx="200" cy="13" r="1.55" fill="#1E293B"/><circle cx="200" cy="18" r="1.55" fill="#1E293B"/><circle cx="200" cy="23" r="1.55" fill="#1E293B"/><circle cx="200" cy="28" r="1.55" fill="#1E293B"/><circle cx="200" cy="33" r="1.55" fill="#1E293B"/><circle cx="200" cy="38" r="1.55" fill="#1E293B"/><circle cx="200" cy="43" r="1.55" fill="#1E293B"/><circle cx="205" cy="13" r="1.55" fill="#1E293B"/><circle cx="205" cy="18" r="1.55" fill="#1E293B"/><circle cx="205" cy="23" r="1.55" fill="#1E293B"/><circle cx="205" cy="28" r="1.55" fill="#1E293B"/><circle cx="205" cy="33" r="1.55" fill="#1E293B"/><circle cx="205" cy="38" r="1.55" fill="#1E293B"/><circle cx="205" cy="43" r="1.55" fill="#1E293B"/><circle cx="205" cy="48" r="1.55" fill="#1E293B"/><circle cx="205" cy="53" r="1.55" fill="#1E293B"/><circle cx="210" cy="13" r="1.55" fill="#1E293B"/><circle cx="210" cy="18" r="1.55" fill="#1E293B"/><circle cx="210" cy="23" r="1.55" fill="#1E293B"/><circle cx="210" cy="28" r="1.55" fill="#1E293B"/><circle cx="210" cy="33" r="1.55" fill="#1E293B"/><circle cx="210" cy="38" r="1.55" fill="#1E293B"/><circle cx="210" cy="43" r="1.55" fill="#1E293B"/><circle cx="210" cy="48" r="1.55" fill="#1E293B"/><circle cx="210" cy="53" r="1.55" fill="#1E293B"/><circle cx="210" cy="58" r="1.55" fill="#1E293B"/><circle cx="215" cy="13" r="1.55" fill="#1E293B"/><circle cx="215" cy="18" r="1.55" fill="#1E293B"/><circle cx="215" cy="23" r="1.55" fill="#1E293B"/><circle cx="215" cy="28" r="1.55" fill="#1E293B"/><circle cx="215" cy="33" r="1.55" fill="#1E293B"/><circle cx="215" cy="38" r="1.55" fill="#1E293B"/><circle cx="215" cy="43" r="1.55" fill="#1E293B"/><circle cx="215" cy="48" r="1.55" fill="#1E293B"/><circle cx="220" cy="13" r="1.55" fill="#1E293B"/><circle cx="220" cy="18" r="1.55" fill="#1E293B"/><circle cx="220" cy="23" r="1.55" fill="#1E293B"/><circle cx="220" cy="28" r="1.55" fill="#1E293B"/><circle cx="220" cy="33" r="1.55" fill="#1E293B"/><circle cx="220" cy="38" r="1.55" fill="#1E293B"/><circle cx="220" cy="43" r="1.55" fill="#1E293B"/><circle cx="220" cy="48" r="1.55" fill="#1E293B"/><circle cx="225" cy="13" r="1.55" fill="#1E293B"/><circle cx="225" cy="18" r="1.55" fill="#1E293B"/><circle cx="225" cy="23" r="1.55" fill="#1E293B"/><circle cx="225" cy="28" r="1.55" fill="#1E293B"/><circle cx="225" cy="33" r="1.55" fill="#1E293B"/><circle cx="225" cy="38" r="1.55" fill="#1E293B"/><circle cx="225" cy="43" r="1.55" fill="#1E293B"/><circle cx="225" cy="48" r="1.55" fill="#1E293B"/><circle cx="225" cy="53" r="1.55" fill="#1E293B"/><circle cx="225" cy="63" r="1.55" fill="#1E293B"/><circle cx="230" cy="13" r="1.55" fill="#1E293B"/><circle cx="230" cy="18" r="1.55" fill="#1E293B"/><circle cx="230" cy="23" r="1.55" fill="#1E293B"/><circle cx="230" cy="28" r="1.55" fill="#1E293B"/><circle cx="230" cy="33" r="1.55" fill="#1E293B"/><circle cx="230" cy="38" r="1.55" fill="#1E293B"/><circle cx="230" cy="43" r="1.55" fill="#1E293B"/><circle cx="230" cy="48" r="1.55" fill="#1E293B"/><circle cx="230" cy="53" r="1.55" fill="#1E293B"/><circle cx="230" cy="58" r="1.55" fill="#1E293B"/><circle cx="230" cy="68" r="1.55" fill="#1E293B"/><circle cx="235" cy="13" r="1.55" fill="#1E293B"/><circle cx="235" cy="18" r="1.55" fill="#1E293B"/><circle cx="235" cy="23" r="1.55" fill="#1E293B"/><circle cx="235" cy="28" r="1.55" fill="#1E293B"/><circle cx="235" cy="33" r="1.55" fill="#1E293B"/><circle cx="235" cy="38" r="1.55" fill="#1E293B"/><circle cx="235" cy="43" r="1.55" fill="#1E293B"/><circle cx="235" cy="48" r="1.55" fill="#1E293B"/><circle cx="235" cy="53" r="1.55" fill="#1E293B"/><circle cx="240" cy="13" r="1.55" fill="#1E293B"/><circle cx="240" cy="18" r="1.55" fill="#1E293B"/><circle cx="240" cy="23" r="1.55" fill="#1E293B"/><circle cx="240" cy="28" r="1.55" fill="#1E293B"/><circle cx="240" cy="33" r="1.55" fill="#1E293B"/><circle cx="240" cy="38" r="1.55" fill="#1E293B"/><circle cx="240" cy="43" r="1.55" fill="#1E293B"/><circle cx="240" cy="48" r="1.55" fill="#1E293B"/><circle cx="240" cy="63" r="1.55" fill="#1E293B"/><circle cx="240" cy="68" r="1.55" fill="#1E293B"/><circle cx="240" cy="83" r="1.55" fill="#1E293B"/><circle cx="240" cy="88" r="1.55" fill="#1E293B"/><circle cx="245" cy="13" r="1.55" fill="#1E293B"/><circle cx="245" cy="18" r="1.55" fill="#1E293B"/><circle cx="245" cy="23" r="1.55" fill="#1E293B"/><circle cx="245" cy="28" r="1.55" fill="#1E293B"/><circle cx="245" cy="33" r="1.55" fill="#1E293B"/><circle cx="245" cy="38" r="1.55" fill="#1E293B"/><circle cx="245" cy="43" r="1.55" fill="#1E293B"/><circle cx="245" cy="83" r="1.55" fill="#1E293B"/><circle cx="245" cy="88" r="1.55" fill="#1E293B"/><circle cx="250" cy="13" r="1.55" fill="#1E293B"/><circle cx="250" cy="18" r="1.55" fill="#1E293B"/><circle cx="250" cy="23" r="1.55" fill="#1E293B"/><circle cx="250" cy="28" r="1.55" fill="#1E293B"/><circle cx="250" cy="33" r="1.55" fill="#1E293B"/><circle cx="250" cy="38" r="1.55" fill="#1E293B"/><circle cx="250" cy="78" r="1.55" fill="#1E293B"/><circle cx="250" cy="83" r="1.55" fill="#1E293B"/><circle cx="250" cy="88" r="1.55" fill="#1E293B"/><circle cx="255" cy="13" r="1.55" fill="#1E293B"/><circle cx="255" cy="18" r="1.55" fill="#1E293B"/><circle cx="255" cy="23" r="1.55" fill="#1E293B"/><circle cx="255" cy="28" r="1.55" fill="#1E293B"/><circle cx="255" cy="78" r="1.55" fill="#1E293B"/><circle cx="255" cy="83" r="1.55" fill="#1E293B"/><circle cx="255" cy="88" r="1.55" fill="#1E293B"/><circle cx="260" cy="18" r="1.55" fill="#1E293B"/><circle cx="260" cy="23" r="1.55" fill="#1E293B"/><circle cx="260" cy="28" r="1.55" fill="#1E293B"/><circle cx="260" cy="78" r="1.55" fill="#1E293B"/><circle cx="260" cy="83" r="1.55" fill="#1E293B"/><circle cx="260" cy="88" r="1.55" fill="#1E293B"/><circle cx="260" cy="93" r="1.55" fill="#1E293B"/><circle cx="265" cy="18" r="1.55" fill="#1E293B"/><circle cx="265" cy="23" r="1.55" fill="#1E293B"/><circle cx="265" cy="83" r="1.55" fill="#1E293B"/><circle cx="265" cy="88" r="1.55" fill="#1E293B"/><circle cx="265" cy="93" r="1.55" fill="#1E293B"/><circle cx="270" cy="18" r="1.55" fill="#1E293B"/><circle cx="270" cy="23" r="1.55" fill="#1E293B"/><circle cx="275" cy="18" r="1.55" fill="#1E293B"/><circle cx="275" cy="23" r="1.55" fill="#1E293B"/><circle cx="280" cy="18" r="1.55" fill="#1E293B"/><circle cx="285" cy="98" r="1.55" fill="#1E293B"/></g>
-      <g><g><circle cx="155.4" cy="30.7" r="7.6" fill="#1D4ED8" stroke="#FBF8F0" stroke-width="1.6"/><text x="155.4" y="33.8" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.8" font-weight="900" fill="#FFFFFF">1</text></g><g><circle cx="192.8" cy="47.3" r="7.6" fill="#B91C1C" stroke="#FBF8F0" stroke-width="1.6"/><text x="192.8" y="50.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.8" font-weight="900" fill="#FFFFFF">2</text></g><g><circle cx="85.9" cy="34.5" r="7.6" fill="#B45309" stroke="#FBF8F0" stroke-width="1.6"/><text x="85.9" y="37.6" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.8" font-weight="900" fill="#FFFFFF">3</text></g><g><circle cx="165.9" cy="37.8" r="7.6" fill="#B91C1C" stroke="#FBF8F0" stroke-width="1.6"/><text x="165.9" y="40.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.8" font-weight="900" fill="#FFFFFF">4</text></g><g><circle cx="85.8" cy="62.3" r="7.6" fill="#0F766E" stroke="#FBF8F0" stroke-width="1.6"/><text x="85.8" y="65.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.8" font-weight="900" fill="#FFFFFF">5</text></g><g><circle cx="232.6" cy="70.7" r="7.6" fill="#C2410C" stroke="#FBF8F0" stroke-width="1.6"/><text x="232.6" y="73.8" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.8" font-weight="900" fill="#FFFFFF">6</text></g><g><circle cx="177.3" cy="59.0" r="7.6" fill="#15803D" stroke="#FBF8F0" stroke-width="1.6"/><text x="177.3" y="62.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.8" font-weight="900" fill="#FFFFFF">7</text></g><g><circle cx="135.3" cy="17.8" r="7.6" fill="#1D4ED8" stroke="#FBF8F0" stroke-width="1.6"/><text x="135.3" y="20.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.8" font-weight="900" fill="#FFFFFF">8</text></g><g><circle cx="208.6" cy="43.9" r="7.6" fill="#0369A1" stroke="#FBF8F0" stroke-width="1.6"/><text x="208.6" y="47.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.8" font-weight="900" fill="#FFFFFF">9</text></g></g>
+      <g><circle cx="25" cy="18" r="1.6" fill="#1E293B"/><circle cx="30" cy="13" r="1.6" fill="#1E293B"/><circle cx="30" cy="18" r="1.6" fill="#1E293B"/><circle cx="35" cy="13" r="1.6" fill="#1E293B"/><circle cx="35" cy="18" r="1.6" fill="#1E293B"/><circle cx="35" cy="23" r="1.6" fill="#1E293B"/><circle cx="40" cy="13" r="1.6" fill="#1E293B"/><circle cx="40" cy="18" r="1.6" fill="#1E293B"/><circle cx="40" cy="23" r="1.6" fill="#1E293B"/><circle cx="45" cy="13" r="1.6" fill="#1E293B"/><circle cx="45" cy="18" r="1.6" fill="#1E293B"/><circle cx="45" cy="23" r="1.6" fill="#1E293B"/><circle cx="45" cy="28" r="1.6" fill="#1E293B"/><circle cx="50" cy="13" r="1.6" fill="#1E293B"/><circle cx="50" cy="18" r="1.6" fill="#1E293B"/><circle cx="50" cy="23" r="1.6" fill="#1E293B"/><circle cx="50" cy="28" r="1.6" fill="#1E293B"/><circle cx="50" cy="33" r="1.6" fill="#1E293B"/><circle cx="55" cy="18" r="1.6" fill="#1E293B"/><circle cx="55" cy="23" r="1.6" fill="#1E293B"/><circle cx="55" cy="28" r="1.6" fill="#1E293B"/><circle cx="55" cy="33" r="1.6" fill="#1E293B"/><circle cx="55" cy="38" r="1.6" fill="#1E293B"/><circle cx="60" cy="18" r="1.6" fill="#1E293B"/><circle cx="60" cy="23" r="1.6" fill="#1E293B"/><circle cx="60" cy="28" r="1.6" fill="#1E293B"/><circle cx="60" cy="33" r="1.6" fill="#1E293B"/><circle cx="60" cy="38" r="1.6" fill="#1E293B"/><circle cx="60" cy="43" r="1.6" fill="#1E293B"/><circle cx="65" cy="18" r="1.6" fill="#1E293B"/><circle cx="65" cy="23" r="1.6" fill="#1E293B"/><circle cx="65" cy="28" r="1.6" fill="#1E293B"/><circle cx="65" cy="33" r="1.6" fill="#1E293B"/><circle cx="65" cy="38" r="1.6" fill="#1E293B"/><circle cx="65" cy="43" r="1.6" fill="#1E293B"/><circle cx="65" cy="53" r="1.6" fill="#1E293B"/><circle cx="70" cy="18" r="1.6" fill="#1E293B"/><circle cx="70" cy="23" r="1.6" fill="#1E293B"/><circle cx="70" cy="28" r="1.6" fill="#1E293B"/><circle cx="70" cy="33" r="1.6" fill="#1E293B"/><circle cx="70" cy="38" r="1.6" fill="#1E293B"/><circle cx="70" cy="43" r="1.6" fill="#1E293B"/><circle cx="70" cy="53" r="1.6" fill="#1E293B"/><circle cx="75" cy="18" r="1.6" fill="#1E293B"/><circle cx="75" cy="23" r="1.6" fill="#1E293B"/><circle cx="75" cy="28" r="1.6" fill="#1E293B"/><circle cx="75" cy="33" r="1.6" fill="#1E293B"/><circle cx="75" cy="38" r="1.6" fill="#1E293B"/><circle cx="75" cy="43" r="1.6" fill="#1E293B"/><circle cx="80" cy="23" r="1.6" fill="#1E293B"/><circle cx="80" cy="28" r="1.6" fill="#1E293B"/><circle cx="80" cy="33" r="1.6" fill="#1E293B"/><circle cx="80" cy="38" r="1.6" fill="#1E293B"/><circle cx="80" cy="43" r="1.6" fill="#1E293B"/><circle cx="85" cy="23" r="1.6" fill="#1E293B"/><circle cx="85" cy="28" r="1.6" fill="#1E293B"/><circle cx="85" cy="33" r="1.6" fill="#1E293B"/><circle cx="85" cy="38" r="1.6" fill="#1E293B"/><circle cx="85" cy="63" r="1.6" fill="#1E293B"/><circle cx="85" cy="68" r="1.6" fill="#1E293B"/><circle cx="85" cy="73" r="1.6" fill="#1E293B"/><circle cx="90" cy="28" r="1.6" fill="#1E293B"/><circle cx="90" cy="63" r="1.6" fill="#1E293B"/><circle cx="90" cy="68" r="1.6" fill="#1E293B"/><circle cx="90" cy="73" r="1.6" fill="#1E293B"/><circle cx="90" cy="78" r="1.6" fill="#1E293B"/><circle cx="90" cy="83" r="1.6" fill="#1E293B"/><circle cx="90" cy="88" r="1.6" fill="#1E293B"/><circle cx="90" cy="93" r="1.6" fill="#1E293B"/><circle cx="90" cy="98" r="1.6" fill="#1E293B"/><circle cx="90" cy="103" r="1.6" fill="#1E293B"/><circle cx="95" cy="28" r="1.6" fill="#1E293B"/><circle cx="95" cy="58" r="1.6" fill="#1E293B"/><circle cx="95" cy="63" r="1.6" fill="#1E293B"/><circle cx="95" cy="68" r="1.6" fill="#1E293B"/><circle cx="95" cy="73" r="1.6" fill="#1E293B"/><circle cx="95" cy="78" r="1.6" fill="#1E293B"/><circle cx="95" cy="83" r="1.6" fill="#1E293B"/><circle cx="95" cy="88" r="1.6" fill="#1E293B"/><circle cx="95" cy="93" r="1.6" fill="#1E293B"/><circle cx="95" cy="98" r="1.6" fill="#1E293B"/><circle cx="100" cy="63" r="1.6" fill="#1E293B"/><circle cx="100" cy="68" r="1.6" fill="#1E293B"/><circle cx="100" cy="73" r="1.6" fill="#1E293B"/><circle cx="100" cy="78" r="1.6" fill="#1E293B"/><circle cx="100" cy="83" r="1.6" fill="#1E293B"/><circle cx="100" cy="88" r="1.6" fill="#1E293B"/><circle cx="100" cy="93" r="1.6" fill="#1E293B"/><circle cx="105" cy="13" r="1.6" fill="#1E293B"/><circle cx="105" cy="18" r="1.6" fill="#1E293B"/><circle cx="105" cy="68" r="1.6" fill="#1E293B"/><circle cx="105" cy="73" r="1.6" fill="#1E293B"/><circle cx="105" cy="78" r="1.6" fill="#1E293B"/><circle cx="105" cy="83" r="1.6" fill="#1E293B"/><circle cx="105" cy="88" r="1.6" fill="#1E293B"/><circle cx="110" cy="13" r="1.6" fill="#1E293B"/><circle cx="110" cy="18" r="1.6" fill="#1E293B"/><circle cx="110" cy="68" r="1.6" fill="#1E293B"/><circle cx="110" cy="73" r="1.6" fill="#1E293B"/><circle cx="110" cy="78" r="1.6" fill="#1E293B"/><circle cx="110" cy="83" r="1.6" fill="#1E293B"/><circle cx="115" cy="13" r="1.6" fill="#1E293B"/><circle cx="115" cy="73" r="1.6" fill="#1E293B"/><circle cx="120" cy="8" r="1.6" fill="#1E293B"/><circle cx="120" cy="13" r="1.6" fill="#1E293B"/><circle cx="135" cy="48" r="1.6" fill="#1E293B"/><circle cx="135" cy="53" r="1.6" fill="#1E293B"/><circle cx="140" cy="33" r="1.6" fill="#1E293B"/><circle cx="140" cy="43" r="1.6" fill="#1E293B"/><circle cx="140" cy="48" r="1.6" fill="#1E293B"/><circle cx="140" cy="53" r="1.6" fill="#1E293B"/><circle cx="140" cy="58" r="1.6" fill="#1E293B"/><circle cx="145" cy="23" r="1.6" fill="#1E293B"/><circle cx="145" cy="33" r="1.6" fill="#1E293B"/><circle cx="145" cy="43" r="1.6" fill="#1E293B"/><circle cx="145" cy="48" r="1.6" fill="#1E293B"/><circle cx="145" cy="53" r="1.6" fill="#1E293B"/><circle cx="145" cy="58" r="1.6" fill="#1E293B"/><circle cx="150" cy="23" r="1.6" fill="#1E293B"/><circle cx="150" cy="28" r="1.6" fill="#1E293B"/><circle cx="150" cy="38" r="1.6" fill="#1E293B"/><circle cx="150" cy="43" r="1.6" fill="#1E293B"/><circle cx="150" cy="48" r="1.6" fill="#1E293B"/><circle cx="150" cy="53" r="1.6" fill="#1E293B"/><circle cx="150" cy="58" r="1.6" fill="#1E293B"/><circle cx="155" cy="18" r="1.6" fill="#1E293B"/><circle cx="155" cy="23" r="1.6" fill="#1E293B"/><circle cx="155" cy="28" r="1.6" fill="#1E293B"/><circle cx="155" cy="38" r="1.6" fill="#1E293B"/><circle cx="155" cy="43" r="1.6" fill="#1E293B"/><circle cx="155" cy="48" r="1.6" fill="#1E293B"/><circle cx="155" cy="53" r="1.6" fill="#1E293B"/><circle cx="155" cy="58" r="1.6" fill="#1E293B"/><circle cx="155" cy="63" r="1.6" fill="#1E293B"/><circle cx="155" cy="68" r="1.6" fill="#1E293B"/><circle cx="155" cy="73" r="1.6" fill="#1E293B"/><circle cx="160" cy="18" r="1.6" fill="#1E293B"/><circle cx="160" cy="23" r="1.6" fill="#1E293B"/><circle cx="160" cy="28" r="1.6" fill="#1E293B"/><circle cx="160" cy="43" r="1.6" fill="#1E293B"/><circle cx="160" cy="48" r="1.6" fill="#1E293B"/><circle cx="160" cy="53" r="1.6" fill="#1E293B"/><circle cx="160" cy="58" r="1.6" fill="#1E293B"/><circle cx="160" cy="63" r="1.6" fill="#1E293B"/><circle cx="160" cy="68" r="1.6" fill="#1E293B"/><circle cx="160" cy="73" r="1.6" fill="#1E293B"/><circle cx="160" cy="78" r="1.6" fill="#1E293B"/><circle cx="160" cy="83" r="1.6" fill="#1E293B"/><circle cx="160" cy="88" r="1.6" fill="#1E293B"/><circle cx="165" cy="13" r="1.6" fill="#1E293B"/><circle cx="165" cy="18" r="1.6" fill="#1E293B"/><circle cx="165" cy="23" r="1.6" fill="#1E293B"/><circle cx="165" cy="28" r="1.6" fill="#1E293B"/><circle cx="165" cy="33" r="1.6" fill="#1E293B"/><circle cx="165" cy="43" r="1.6" fill="#1E293B"/><circle cx="165" cy="48" r="1.6" fill="#1E293B"/><circle cx="165" cy="53" r="1.6" fill="#1E293B"/><circle cx="165" cy="58" r="1.6" fill="#1E293B"/><circle cx="165" cy="63" r="1.6" fill="#1E293B"/><circle cx="165" cy="68" r="1.6" fill="#1E293B"/><circle cx="165" cy="73" r="1.6" fill="#1E293B"/><circle cx="165" cy="78" r="1.6" fill="#1E293B"/><circle cx="165" cy="83" r="1.6" fill="#1E293B"/><circle cx="165" cy="88" r="1.6" fill="#1E293B"/><circle cx="170" cy="13" r="1.6" fill="#1E293B"/><circle cx="170" cy="18" r="1.6" fill="#1E293B"/><circle cx="170" cy="23" r="1.6" fill="#1E293B"/><circle cx="170" cy="28" r="1.6" fill="#1E293B"/><circle cx="170" cy="33" r="1.6" fill="#1E293B"/><circle cx="170" cy="43" r="1.6" fill="#1E293B"/><circle cx="170" cy="48" r="1.6" fill="#1E293B"/><circle cx="170" cy="53" r="1.6" fill="#1E293B"/><circle cx="170" cy="58" r="1.6" fill="#1E293B"/><circle cx="170" cy="63" r="1.6" fill="#1E293B"/><circle cx="170" cy="68" r="1.6" fill="#1E293B"/><circle cx="170" cy="73" r="1.6" fill="#1E293B"/><circle cx="170" cy="78" r="1.6" fill="#1E293B"/><circle cx="170" cy="83" r="1.6" fill="#1E293B"/><circle cx="170" cy="88" r="1.6" fill="#1E293B"/><circle cx="175" cy="13" r="1.6" fill="#1E293B"/><circle cx="175" cy="18" r="1.6" fill="#1E293B"/><circle cx="175" cy="23" r="1.6" fill="#1E293B"/><circle cx="175" cy="28" r="1.6" fill="#1E293B"/><circle cx="175" cy="43" r="1.6" fill="#1E293B"/><circle cx="175" cy="48" r="1.6" fill="#1E293B"/><circle cx="175" cy="53" r="1.6" fill="#1E293B"/><circle cx="175" cy="58" r="1.6" fill="#1E293B"/><circle cx="175" cy="63" r="1.6" fill="#1E293B"/><circle cx="175" cy="68" r="1.6" fill="#1E293B"/><circle cx="175" cy="73" r="1.6" fill="#1E293B"/><circle cx="175" cy="78" r="1.6" fill="#1E293B"/><circle cx="175" cy="83" r="1.6" fill="#1E293B"/><circle cx="180" cy="13" r="1.6" fill="#1E293B"/><circle cx="180" cy="18" r="1.6" fill="#1E293B"/><circle cx="180" cy="23" r="1.6" fill="#1E293B"/><circle cx="180" cy="28" r="1.6" fill="#1E293B"/><circle cx="180" cy="43" r="1.6" fill="#1E293B"/><circle cx="180" cy="48" r="1.6" fill="#1E293B"/><circle cx="180" cy="53" r="1.6" fill="#1E293B"/><circle cx="180" cy="58" r="1.6" fill="#1E293B"/><circle cx="180" cy="63" r="1.6" fill="#1E293B"/><circle cx="185" cy="13" r="1.6" fill="#1E293B"/><circle cx="185" cy="18" r="1.6" fill="#1E293B"/><circle cx="185" cy="23" r="1.6" fill="#1E293B"/><circle cx="185" cy="28" r="1.6" fill="#1E293B"/><circle cx="185" cy="33" r="1.6" fill="#1E293B"/><circle cx="185" cy="38" r="1.6" fill="#1E293B"/><circle cx="185" cy="43" r="1.6" fill="#1E293B"/><circle cx="185" cy="48" r="1.6" fill="#1E293B"/><circle cx="185" cy="53" r="1.6" fill="#1E293B"/><circle cx="185" cy="58" r="1.6" fill="#1E293B"/><circle cx="190" cy="18" r="1.6" fill="#1E293B"/><circle cx="190" cy="23" r="1.6" fill="#1E293B"/><circle cx="190" cy="28" r="1.6" fill="#1E293B"/><circle cx="190" cy="33" r="1.6" fill="#1E293B"/><circle cx="190" cy="38" r="1.6" fill="#1E293B"/><circle cx="190" cy="43" r="1.6" fill="#1E293B"/><circle cx="190" cy="48" r="1.6" fill="#1E293B"/><circle cx="190" cy="53" r="1.6" fill="#1E293B"/><circle cx="195" cy="18" r="1.6" fill="#1E293B"/><circle cx="195" cy="23" r="1.6" fill="#1E293B"/><circle cx="195" cy="28" r="1.6" fill="#1E293B"/><circle cx="195" cy="33" r="1.6" fill="#1E293B"/><circle cx="195" cy="38" r="1.6" fill="#1E293B"/><circle cx="195" cy="43" r="1.6" fill="#1E293B"/><circle cx="200" cy="13" r="1.6" fill="#1E293B"/><circle cx="200" cy="18" r="1.6" fill="#1E293B"/><circle cx="200" cy="23" r="1.6" fill="#1E293B"/><circle cx="200" cy="28" r="1.6" fill="#1E293B"/><circle cx="200" cy="33" r="1.6" fill="#1E293B"/><circle cx="200" cy="38" r="1.6" fill="#1E293B"/><circle cx="200" cy="43" r="1.6" fill="#1E293B"/><circle cx="205" cy="13" r="1.6" fill="#1E293B"/><circle cx="205" cy="18" r="1.6" fill="#1E293B"/><circle cx="205" cy="23" r="1.6" fill="#1E293B"/><circle cx="205" cy="28" r="1.6" fill="#1E293B"/><circle cx="205" cy="33" r="1.6" fill="#1E293B"/><circle cx="205" cy="38" r="1.6" fill="#1E293B"/><circle cx="205" cy="43" r="1.6" fill="#1E293B"/><circle cx="205" cy="48" r="1.6" fill="#1E293B"/><circle cx="205" cy="53" r="1.6" fill="#1E293B"/><circle cx="210" cy="13" r="1.6" fill="#1E293B"/><circle cx="210" cy="18" r="1.6" fill="#1E293B"/><circle cx="210" cy="23" r="1.6" fill="#1E293B"/><circle cx="210" cy="28" r="1.6" fill="#1E293B"/><circle cx="210" cy="33" r="1.6" fill="#1E293B"/><circle cx="210" cy="38" r="1.6" fill="#1E293B"/><circle cx="210" cy="43" r="1.6" fill="#1E293B"/><circle cx="210" cy="48" r="1.6" fill="#1E293B"/><circle cx="210" cy="53" r="1.6" fill="#1E293B"/><circle cx="210" cy="58" r="1.6" fill="#1E293B"/><circle cx="215" cy="13" r="1.6" fill="#1E293B"/><circle cx="215" cy="18" r="1.6" fill="#1E293B"/><circle cx="215" cy="23" r="1.6" fill="#1E293B"/><circle cx="215" cy="28" r="1.6" fill="#1E293B"/><circle cx="215" cy="33" r="1.6" fill="#1E293B"/><circle cx="215" cy="38" r="1.6" fill="#1E293B"/><circle cx="215" cy="43" r="1.6" fill="#1E293B"/><circle cx="215" cy="48" r="1.6" fill="#1E293B"/><circle cx="220" cy="13" r="1.6" fill="#1E293B"/><circle cx="220" cy="18" r="1.6" fill="#1E293B"/><circle cx="220" cy="23" r="1.6" fill="#1E293B"/><circle cx="220" cy="28" r="1.6" fill="#1E293B"/><circle cx="220" cy="33" r="1.6" fill="#1E293B"/><circle cx="220" cy="38" r="1.6" fill="#1E293B"/><circle cx="220" cy="43" r="1.6" fill="#1E293B"/><circle cx="220" cy="48" r="1.6" fill="#1E293B"/><circle cx="225" cy="13" r="1.6" fill="#1E293B"/><circle cx="225" cy="18" r="1.6" fill="#1E293B"/><circle cx="225" cy="23" r="1.6" fill="#1E293B"/><circle cx="225" cy="28" r="1.6" fill="#1E293B"/><circle cx="225" cy="33" r="1.6" fill="#1E293B"/><circle cx="225" cy="38" r="1.6" fill="#1E293B"/><circle cx="225" cy="43" r="1.6" fill="#1E293B"/><circle cx="225" cy="48" r="1.6" fill="#1E293B"/><circle cx="225" cy="53" r="1.6" fill="#1E293B"/><circle cx="225" cy="63" r="1.6" fill="#1E293B"/><circle cx="230" cy="13" r="1.6" fill="#1E293B"/><circle cx="230" cy="18" r="1.6" fill="#1E293B"/><circle cx="230" cy="23" r="1.6" fill="#1E293B"/><circle cx="230" cy="28" r="1.6" fill="#1E293B"/><circle cx="230" cy="33" r="1.6" fill="#1E293B"/><circle cx="230" cy="38" r="1.6" fill="#1E293B"/><circle cx="230" cy="43" r="1.6" fill="#1E293B"/><circle cx="230" cy="48" r="1.6" fill="#1E293B"/><circle cx="230" cy="53" r="1.6" fill="#1E293B"/><circle cx="230" cy="58" r="1.6" fill="#1E293B"/><circle cx="230" cy="68" r="1.6" fill="#1E293B"/><circle cx="235" cy="13" r="1.6" fill="#1E293B"/><circle cx="235" cy="18" r="1.6" fill="#1E293B"/><circle cx="235" cy="23" r="1.6" fill="#1E293B"/><circle cx="235" cy="28" r="1.6" fill="#1E293B"/><circle cx="235" cy="33" r="1.6" fill="#1E293B"/><circle cx="235" cy="38" r="1.6" fill="#1E293B"/><circle cx="235" cy="43" r="1.6" fill="#1E293B"/><circle cx="235" cy="48" r="1.6" fill="#1E293B"/><circle cx="235" cy="53" r="1.6" fill="#1E293B"/><circle cx="240" cy="13" r="1.6" fill="#1E293B"/><circle cx="240" cy="18" r="1.6" fill="#1E293B"/><circle cx="240" cy="23" r="1.6" fill="#1E293B"/><circle cx="240" cy="28" r="1.6" fill="#1E293B"/><circle cx="240" cy="33" r="1.6" fill="#1E293B"/><circle cx="240" cy="38" r="1.6" fill="#1E293B"/><circle cx="240" cy="43" r="1.6" fill="#1E293B"/><circle cx="240" cy="48" r="1.6" fill="#1E293B"/><circle cx="240" cy="63" r="1.6" fill="#1E293B"/><circle cx="240" cy="68" r="1.6" fill="#1E293B"/><circle cx="240" cy="83" r="1.6" fill="#1E293B"/><circle cx="240" cy="88" r="1.6" fill="#1E293B"/><circle cx="245" cy="13" r="1.6" fill="#1E293B"/><circle cx="245" cy="18" r="1.6" fill="#1E293B"/><circle cx="245" cy="23" r="1.6" fill="#1E293B"/><circle cx="245" cy="28" r="1.6" fill="#1E293B"/><circle cx="245" cy="33" r="1.6" fill="#1E293B"/><circle cx="245" cy="38" r="1.6" fill="#1E293B"/><circle cx="245" cy="43" r="1.6" fill="#1E293B"/><circle cx="245" cy="83" r="1.6" fill="#1E293B"/><circle cx="245" cy="88" r="1.6" fill="#1E293B"/><circle cx="250" cy="13" r="1.6" fill="#1E293B"/><circle cx="250" cy="18" r="1.6" fill="#1E293B"/><circle cx="250" cy="23" r="1.6" fill="#1E293B"/><circle cx="250" cy="28" r="1.6" fill="#1E293B"/><circle cx="250" cy="33" r="1.6" fill="#1E293B"/><circle cx="250" cy="38" r="1.6" fill="#1E293B"/><circle cx="250" cy="78" r="1.6" fill="#1E293B"/><circle cx="250" cy="83" r="1.6" fill="#1E293B"/><circle cx="250" cy="88" r="1.6" fill="#1E293B"/><circle cx="255" cy="13" r="1.6" fill="#1E293B"/><circle cx="255" cy="18" r="1.6" fill="#1E293B"/><circle cx="255" cy="23" r="1.6" fill="#1E293B"/><circle cx="255" cy="28" r="1.6" fill="#1E293B"/><circle cx="255" cy="78" r="1.6" fill="#1E293B"/><circle cx="255" cy="83" r="1.6" fill="#1E293B"/><circle cx="255" cy="88" r="1.6" fill="#1E293B"/><circle cx="260" cy="18" r="1.6" fill="#1E293B"/><circle cx="260" cy="23" r="1.6" fill="#1E293B"/><circle cx="260" cy="28" r="1.6" fill="#1E293B"/><circle cx="260" cy="78" r="1.6" fill="#1E293B"/><circle cx="260" cy="83" r="1.6" fill="#1E293B"/><circle cx="260" cy="88" r="1.6" fill="#1E293B"/><circle cx="260" cy="93" r="1.6" fill="#1E293B"/><circle cx="265" cy="18" r="1.6" fill="#1E293B"/><circle cx="265" cy="23" r="1.6" fill="#1E293B"/><circle cx="265" cy="83" r="1.6" fill="#1E293B"/><circle cx="265" cy="88" r="1.6" fill="#1E293B"/><circle cx="265" cy="93" r="1.6" fill="#1E293B"/><circle cx="270" cy="18" r="1.6" fill="#1E293B"/><circle cx="270" cy="23" r="1.6" fill="#1E293B"/><circle cx="275" cy="18" r="1.6" fill="#1E293B"/><circle cx="275" cy="23" r="1.6" fill="#1E293B"/><circle cx="280" cy="18" r="1.6" fill="#1E293B"/><circle cx="285" cy="98" r="1.6" fill="#1E293B"/></g>
+      <g><g><circle cx="155.4" cy="30.7" r="8.2" fill="#1D4ED8" stroke="#FBF8F0" stroke-width="1.8"/><text x="155.4" y="34.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="900" fill="#FFFFFF">1</text></g><g><circle cx="192.8" cy="47.3" r="8.2" fill="#B91C1C" stroke="#FBF8F0" stroke-width="1.8"/><text x="192.8" y="50.7" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="900" fill="#FFFFFF">2</text></g><g><circle cx="85.9" cy="34.5" r="8.2" fill="#B45309" stroke="#FBF8F0" stroke-width="1.8"/><text x="85.9" y="37.9" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="900" fill="#FFFFFF">3</text></g><g><circle cx="165.9" cy="37.8" r="8.2" fill="#B91C1C" stroke="#FBF8F0" stroke-width="1.8"/><text x="165.9" y="41.2" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="900" fill="#FFFFFF">4</text></g><g><circle cx="85.8" cy="62.3" r="8.2" fill="#0F766E" stroke="#FBF8F0" stroke-width="1.8"/><text x="85.8" y="65.7" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="900" fill="#FFFFFF">5</text></g><g><circle cx="232.6" cy="70.7" r="8.2" fill="#C2410C" stroke="#FBF8F0" stroke-width="1.8"/><text x="232.6" y="74.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="900" fill="#FFFFFF">6</text></g><g><circle cx="177.3" cy="59.0" r="8.2" fill="#15803D" stroke="#FBF8F0" stroke-width="1.8"/><text x="177.3" y="62.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="900" fill="#FFFFFF">7</text></g><g><circle cx="135.3" cy="17.8" r="8.2" fill="#1D4ED8" stroke="#FBF8F0" stroke-width="1.8"/><text x="135.3" y="21.2" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="900" fill="#FFFFFF">8</text></g><g><circle cx="208.6" cy="43.9" r="8.2" fill="#0369A1" stroke="#FBF8F0" stroke-width="1.8"/><text x="208.6" y="47.3" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="900" fill="#FFFFFF">9</text></g></g>
     </svg>
     
     </div>
 
     <div class="briefs-box">
-      <div class="panel-hdr"><span>ALSO ON 26 NOV · 4 GLOBAL BRIEFS</span><span style="color:#475569;font-size:8.4px;">ALL OFFICIAL</span></div>
-      <div class="briefs-list"><div class="brief"><span class="b-bar" style="background:#4338CA;"></span><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:8.6px;font-weight:900;padding:1px 4.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">O</span><span class="b-txt"><b>Oceania:</b> Australia passes Trade Consultation Bill 2026; NZ staff rally over RNZ cuts.</span></div><div class="brief"><span class="b-bar" style="background:#6D28D9;"></span><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:8.6px;font-weight:900;padding:1px 4.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">O</span><span class="b-txt"><b>East Asia:</b> China slams Australia–Philippines pact; CPTPP–EU Hanoi talks back WTO.</span></div><div class="brief"><span class="b-bar" style="background:#334155;"></span><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:8.6px;font-weight:900;padding:1px 4.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">O</span><span class="b-txt"><b>Global Sea:</b> UNCTAD Maritime 2026 warns near-zero trade growth from Red Sea shocks.</span></div><div class="brief"><span class="b-bar" style="background:#15803D;"></span><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:8.6px;font-weight:900;padding:1px 4.5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">O</span><span class="b-txt"><b>Sudan · IOM:</b> Over 383K displaced in Kordofan (15.3K fled in Nov); UK tables EU Bill.</span></div></div>
+      <div class="panel-hdr"><span>ALSO ON 26 NOV · 4 BRIEFS</span><span style="color:#475569;font-size:8.8px;">OFFICIAL</span></div>
+      <div class="briefs-list"><div class="brief"><span class="b-bar" style="background:#4338CA;"></span><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.2px;font-weight:900;padding:1.5px 5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">O</span><span class="b-txt"><b>Oceania:</b> Australia passes Trade Treaty Bill; NZ staff protest RNZ cuts.</span></div><div class="brief"><span class="b-bar" style="background:#6D28D9;"></span><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.2px;font-weight:900;padding:1.5px 5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">O</span><span class="b-txt"><b>East Asia:</b> China slams Aus–Phil pact; CPTPP–EU Hanoi talks back WTO.</span></div><div class="brief"><span class="b-bar" style="background:#334155;"></span><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.2px;font-weight:900;padding:1.5px 5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">O</span><span class="b-txt"><b>Global Sea:</b> UNCTAD Maritime 2026 warns near-zero trade growth.</span></div><div class="brief"><span class="b-bar" style="background:#15803D;"></span><span style="display:inline-block;background:#1E3A8A;color:#FFFFFF;font-family:Arial,sans-serif;font-size:9.2px;font-weight:900;padding:1.5px 5px;border-radius:2.5px;letter-spacing:0.3px;line-height:1.1;vertical-align:middle;">O</span><span class="b-txt"><b>Sudan · UK:</b> IOM logs &gt;383K displaced in Kordofan; UK tables EU Bill.</span></div></div>
     </div>
 
     <div class="audit-box">
-      <div class="audit-hdr">DATE CHECK · LEFT OUT</div>
-      <div class="audit-row"><span class="atag">NOV 25</span>FCC SpaceX 1M satellites</div>
-      <div class="audit-row"><span class="atag">NOV 25</span>Cairo tanker blast (31 dead)</div>
-      <div class="audit-row"><span class="atag">NOV 25</span>SA Ramaphosa court ruling</div>
-      <div class="audit-row"><span class="atag">NOV 27</span>Taiwan local election polls</div>
+      <div class="audit-hdr">DATE CHECK · EXCLUDED</div>
+      <div class="audit-row"><span class="atag">NOV 25</span>SpaceX 1M satellites</div>
+      <div class="audit-row"><span class="atag">NOV 25</span>Cairo tanker blast (31)</div>
+      <div class="audit-row"><span class="atag">NOV 25</span>SA Ramaphosa ruling</div>
+      <div class="audit-row"><span class="atag">NOV 27</span>Taiwan election polls</div>
     </div>
   </section>
 
   <footer class="footer">
-    <span>THURSDAY, 26 NOVEMBER 2026 (00:00–23:59 UTC) · 9 ILLUSTRATED + 4 BRIEFS = 13 UNIQUE STORIES</span>
-    <span>ALL CLAIMS &amp; DENIALS LABELED · PRIOR-DAY EVENTS EXCLUDED</span>
+    <span>THURSDAY, 26 NOVEMBER 2026 (00:00–23:59 UTC) · 9 PICTORIAL SCENES + 4 BRIEFS = 13 STORIES</span>
+    <span>ALL CLAIMS &amp; DENIALS LABELED · OFF-DAY NEWS EXCLUDED</span>
   </footer>
 
 </div>
