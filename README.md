@@ -1,8 +1,8 @@
 # World in One Day — Thursday, 26 November 2026
 
-[![Bounty](https://img.shields.io/badge/make.fun-news--image--20261126-1D4ED8?style=flat-square)](https://make.fun/bounty/news-image-20261126)
-[![License: MIT](https://img.shields.io/badge/license-MIT-15803D?style=flat-square)](./LICENSE)
-[![Format](https://img.shields.io/badge/image-1024x1024_PNG-B45309?style=flat-square)](#)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/0xnewbiewhermes/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/0xnewbiewhermes/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 A single `1024x1024` editorial news broadsheet summarizing **Thursday, 26 November 2026 (00:00–23:59 UTC)** for the [make.fun `news-image-20261126` bounty](https://make.fun/bounty/news-image-20261126).
 
