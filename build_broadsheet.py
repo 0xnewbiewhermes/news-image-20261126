@@ -163,8 +163,8 @@ def build_world_map_svg() -> str:
       </g>
       <g>{''.join(dots)}</g>
       <g>{''.join(pin_svg)}</g>
-      <rect x="4" y="128" width="136" height="12" rx="2" fill="#0F172A" fill-opacity="0.86"/>
-      <text x="8" y="136.8" font-family="Arial,sans-serif" font-size="7.2" font-weight="800" fill="#FFFFFF">PINS 1–11 MATCH ILLUSTRATED CARDS</text>
+      <rect x="4" y="128" width="156" height="12" rx="2" fill="#0F172A" fill-opacity="0.88"/>
+      <text x="8" y="136.8" font-family="Arial,sans-serif" font-size="7.1" font-weight="800" fill="#FFFFFF">PINS 1–11 MATCH ILLUSTRATED CARDS</text>
     </svg>
     """
 
@@ -414,7 +414,7 @@ def build_html() -> str:
                 "struck Saudi Arabia's Jazan refinery, killing a Nepalese worker and triggering "
                 "Saudi-led retaliatory airstrikes across Houthi-held Yemen. <i>(CNN · Xinhua)</i>"
             ),
-            "why": "Dual military and oil strikes widen Gulf risks beyond Gaza.",
+            "why": "Dual military and oil strikes widen Gulf security risk.",
         },
         {
             "num": 3,
